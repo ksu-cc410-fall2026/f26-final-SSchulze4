@@ -1,0 +1,1719 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="generator" content="pdoc3 0.11.6">
+<title>python.test.monsterencounter.data.testMonsters.test_Monster API documentation</title>
+<meta name="description" content="Method for testing monster package …">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/sanitize.min.css" integrity="sha512-y1dtMcuvtTMJc1yPgEqF0ZjQbhnc/bFhyvIyVNb9Zk5mIGtqVaAB1Ttl28su8AvFMOY0EwRbAe+HCLqj6W7/KA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/typography.min.css" integrity="sha512-Y1DYSb995BAfxobCkKepB1BqJJTPrOp3zPL74AWFugHHmmdcvO+C48WLrUOlhGMc0QG7AE3f7gmvvcrmX2fDoA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css" crossorigin>
+<style>:root{--highlight-color:#fe9}.flex{display:flex !important}body{line-height:1.5em}#content{padding:20px}#sidebar{padding:1.5em;overflow:hidden}#sidebar > *:last-child{margin-bottom:2cm}.http-server-breadcrumbs{font-size:130%;margin:0 0 15px 0}#footer{font-size:.75em;padding:5px 30px;border-top:1px solid #ddd;text-align:right}#footer p{margin:0 0 0 1em;display:inline-block}#footer p:last-child{margin-right:30px}h1,h2,h3,h4,h5{font-weight:300}h1{font-size:2.5em;line-height:1.1em}h2{font-size:1.75em;margin:2em 0 .50em 0}h3{font-size:1.4em;margin:1.6em 0 .7em 0}h4{margin:0;font-size:105%}h1:target,h2:target,h3:target,h4:target,h5:target,h6:target{background:var(--highlight-color);padding:.2em 0}a{color:#058;text-decoration:none;transition:color .2s ease-in-out}a:visited{color:#503}a:hover{color:#b62}.title code{font-weight:bold}h2[id^="header-"]{margin-top:2em}.ident{color:#900;font-weight:bold}pre code{font-size:.8em;line-height:1.4em;padding:1em;display:block}code{background:#f3f3f3;font-family:"DejaVu Sans Mono",monospace;padding:1px 4px;overflow-wrap:break-word}h1 code{background:transparent}pre{border-top:1px solid #ccc;border-bottom:1px solid #ccc;margin:1em 0}#http-server-module-list{display:flex;flex-flow:column}#http-server-module-list div{display:flex}#http-server-module-list dt{min-width:10%}#http-server-module-list p{margin-top:0}.toc ul,#index{list-style-type:none;margin:0;padding:0}#index code{background:transparent}#index h3{border-bottom:1px solid #ddd}#index ul{padding:0}#index h4{margin-top:.6em;font-weight:bold}@media (min-width:200ex){#index .two-column{column-count:2}}@media (min-width:300ex){#index .two-column{column-count:3}}dl{margin-bottom:2em}dl dl:last-child{margin-bottom:4em}dd{margin:0 0 1em 3em}#header-classes + dl > dd{margin-bottom:3em}dd dd{margin-left:2em}dd p{margin:10px 0}.name{background:#eee;font-size:.85em;padding:5px 10px;display:inline-block;min-width:40%}.name:hover{background:#e0e0e0}dt:target .name{background:var(--highlight-color)}.name > span:first-child{white-space:nowrap}.name.class > span:nth-child(2){margin-left:.4em}.inherited{color:#999;border-left:5px solid #eee;padding-left:1em}.inheritance em{font-style:normal;font-weight:bold}.desc h2{font-weight:400;font-size:1.25em}.desc h3{font-size:1em}.desc dt code{background:inherit}.source > summary,.git-link-div{color:#666;text-align:right;font-weight:400;font-size:.8em;text-transform:uppercase}.source summary > *{white-space:nowrap;cursor:pointer}.git-link{color:inherit;margin-left:1em}.source pre{max-height:500px;overflow:auto;margin:0}.source pre code{font-size:12px;overflow:visible;min-width:max-content}.hlist{list-style:none}.hlist li{display:inline}.hlist li:after{content:',\2002'}.hlist li:last-child:after{content:none}.hlist .hlist{display:inline;padding-left:1em}img{max-width:100%}td{padding:0 .5em}.admonition{padding:.1em 1em;margin:1em 0}.admonition-title{font-weight:bold}.admonition.note,.admonition.info,.admonition.important{background:#aef}.admonition.todo,.admonition.versionadded,.admonition.tip,.admonition.hint{background:#dfd}.admonition.warning,.admonition.versionchanged,.admonition.deprecated{background:#fd4}.admonition.error,.admonition.danger,.admonition.caution{background:lightpink}</style>
+<style media="screen and (min-width: 700px)">@media screen and (min-width:700px){#sidebar{width:30%;height:100vh;overflow:auto;position:sticky;top:0}#content{width:70%;max-width:100ch;padding:3em 4em;border-left:1px solid #ddd}pre code{font-size:1em}.name{font-size:1em}main{display:flex;flex-direction:row-reverse;justify-content:flex-end}.toc ul ul,#index ul ul{padding-left:1em}.toc > ul > li{margin-top:.5em}}</style>
+<style media="print">@media print{#sidebar h1{page-break-before:always}.source{display:none}}@media print{*{background:transparent !important;color:#000 !important;box-shadow:none !important;text-shadow:none !important}a[href]:after{content:" (" attr(href) ")";font-size:90%}a[href][title]:after{content:none}abbr[title]:after{content:" (" attr(title) ")"}.ir a:after,a[href^="javascript:"]:after,a[href^="#"]:after{content:""}pre,blockquote{border:1px solid #999;page-break-inside:avoid}thead{display:table-header-group}tr,img{page-break-inside:avoid}img{max-width:100% !important}@page{margin:0.5cm}p,h2,h3{orphans:3;widows:3}h1,h2,h3,h4,h5,h6{page-break-after:avoid}}</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" integrity="sha512-D9gUyxqja7hBtkWpPWGt9wfbfaMGVt9gnyCvYa+jojwwPHLCzUm5i8rpk7vD7wNee9bA35eYIjobYPaQuKS1MQ==" crossorigin></script>
+<script>window.addEventListener('DOMContentLoaded', () => {
+hljs.configure({languages: ['bash', 'css', 'diff', 'graphql', 'ini', 'javascript', 'json', 'plaintext', 'python', 'python-repl', 'rust', 'shell', 'sql', 'typescript', 'xml', 'yaml']});
+hljs.highlightAll();
+/* Collapse source docstrings */
+setTimeout(() => {
+[...document.querySelectorAll('.hljs.language-python > .hljs-string')]
+.filter(el => el.innerHTML.length > 200 && ['"""', "'''"].includes(el.innerHTML.substring(0, 3)))
+.forEach(el => {
+let d = document.createElement('details');
+d.classList.add('hljs-string');
+d.innerHTML = '<summary>"""</summary>' + el.innerHTML.substring(3);
+el.replaceWith(d);
+});
+}, 100);
+})</script>
+</head>
+<body>
+<main>
+<article id="content">
+<header>
+<h1 class="title">Module <code>python.test.monsterencounter.data.testMonsters.test_Monster</code></h1>
+</header>
+<section id="section-intro">
+<p>Method for testing monster package.</p>
+<p>Usage: Contains the method detailing tests for
+monsters.py.</p>
+<p>Author: Sean Schulze
+Version: 0.1</p>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+<h2 class="section-title" id="header-classes">Classes</h2>
+<dl>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster"><code class="flex name class">
+<span>class <span class="ident">TestMonster</span></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class TestMonster:
+    &#34;&#34;&#34;Testing monster.&#34;&#34;&#34;
+
+    def fake_monster(self) -&gt; Monster:
+        &#34;&#34;&#34;Fake monster for testing use.&#34;&#34;&#34;
+        monster = Monster()
+        monster.name = &#34;Fake&#34;
+        monster.meta = &#34;Small humanoid&#34;
+        monster.types = &#34;Humanoid&#34;
+        monster.armor_class = 15
+        monster.total_hit_points = 20
+        monster.speed = 30
+
+        monster.strength = 14
+        monster.dexterity = 13
+        monster.constitution = 12
+        monster.intelligence = 10
+        monster.wisdom = 8
+        monster.charisma = 7
+
+        monster.skills = &#34;Skill +4&#34;
+        monster.senses = &#34;Darkvision 60 ft.&#34;
+        monster.languages = &#34;Common, Fake&#34;
+        monster.challenge = &#34;1 (200 XP)&#34;
+        monster.cr = 1.0
+        monster.damage_immunities = &#34;Poison&#34;
+        monster.condition_immunities = &#34;Charmed&#34;
+        monster.traits = &#34;Antimagic Susceptibility&#34;
+        monster.actions = &#34;Multiattack&#34;
+        monster.damage_resistances = &#34;Cold&#34;
+        monster.damage_vulnerabilities = &#34;Fire&#34;
+        monster.legendary_actions = &#34;Tail Attack&#34;
+        monster.saving_throws = &#34;DEX +5, CON +10&#34;
+
+        return monster
+
+    def test_initialize_with_base_values(self) -&gt; None:
+        &#34;&#34;&#34;Init sets values.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.name == &#34;&#34;
+        assert monster.meta == &#34;&#34;
+        assert monster.types == &#34;&#34;
+        assert monster.armor_class == 0
+        assert monster.total_hit_points == 0
+        assert monster.current_hit_points == 0
+        assert monster.speed == 0
+        assert monster.strength == 0
+        assert monster.dexterity == 0
+        assert monster.constitution == 0
+        assert monster.intelligence == 0
+        assert monster.wisdom == 0
+        assert monster.charisma == 0
+        assert monster.skills == &#34;&#34;
+        assert monster.senses == &#34;&#34;
+        assert monster.languages == &#34;&#34;
+        assert monster.challenge == &#34;&#34;
+        assert monster.cr == 0.0
+        assert monster.difficulty == Difficulty.NORMAL
+        assert monster.damage_immunities == &#34;&#34;
+        assert monster.condition_immunities == &#34;&#34;
+        assert monster.traits == &#34;&#34;
+        assert monster.actions == &#34;&#34;
+        assert monster.damage_resistances == &#34;&#34;
+        assert monster.damage_vulnerabilities == &#34;&#34;
+        assert monster.legendary_actions == &#34;&#34;
+        assert monster.saving_throws == &#34;&#34;
+
+    def test_name(self) -&gt; None:
+        &#34;&#34;&#34;Testing name setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.name == &#34;&#34;
+
+        monster.name = &#34;Fake&#34;
+
+        assert monster.name == &#34;Fake&#34;
+
+    def test_meta(self) -&gt; None:
+        &#34;&#34;&#34;Testing meta setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.meta == &#34;&#34;
+
+        monster.meta = &#34;Small humanoid&#34;
+
+        assert monster.meta == &#34;Small humanoid&#34;
+
+    def test_types(self) -&gt; None:
+        &#34;&#34;&#34;Testing types setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.types == &#34;&#34;
+
+        monster.types = &#34;Humanoid&#34;
+
+        assert monster.types == &#34;Humanoid&#34;
+
+    def test_armor_class(self) -&gt; None:
+        &#34;&#34;&#34;Testing armor class setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.armor_class == 0
+
+        monster.armor_class = 15
+
+        assert monster.armor_class == 15
+
+    def test_speed(self) -&gt; None:
+        &#34;&#34;&#34;Testing speed setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.speed == 0
+
+        monster.speed = 30
+
+        assert monster.speed == 30
+
+    def test_strength(self) -&gt; None:
+        &#34;&#34;&#34;Testing strength setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.strength == 0
+
+        monster.strength = 14
+
+        assert monster.strength == 14
+
+    def test_dexterity(self) -&gt; None:
+        &#34;&#34;&#34;Testing dexterity setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.dexterity == 0
+
+        monster.dexterity = 12
+
+        assert monster.dexterity == 12
+
+    def test_constitution(self) -&gt; None:
+        &#34;&#34;&#34;Testing constitution setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.constitution == 0
+
+        monster.constitution = 13
+
+        assert monster.constitution == 13
+
+    def test_intelligence(self) -&gt; None:
+        &#34;&#34;&#34;Testing intelligence setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.intelligence == 0
+
+        monster.intelligence = 10
+
+        assert monster.intelligence == 10
+
+    def test_wisdom(self) -&gt; None:
+        &#34;&#34;&#34;Testing wisdom setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.wisdom == 0
+
+        monster.wisdom = 8
+
+        assert monster.wisdom == 8
+
+    def test_charisma(self) -&gt; None:
+        &#34;&#34;&#34;Testing charisma setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.charisma == 0
+
+        monster.charisma = 9
+
+        assert monster.charisma == 9
+
+    def test_skills(self) -&gt; None:
+        &#34;&#34;&#34;Testing skills setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.skills == &#34;&#34;
+
+        monster.skills = [&#34;Skill +4&#34;]
+
+        assert monster.skills == [&#34;Skill +4&#34;]
+        assert len(monster.skills) == 1
+
+    def test_senses(self) -&gt; None:
+        &#34;&#34;&#34;Testing senses setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.senses == &#34;&#34;
+
+        monster.senses = [&#34;Darkvision 60 ft.&#34;]
+
+        assert monster.senses == [&#34;Darkvision 60 ft.&#34;]
+        assert len(monster.senses) == 1
+
+    def test_languages(self) -&gt; None:
+        &#34;&#34;&#34;Testing languages setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.languages == &#34;&#34;
+
+        monster.languages = [&#34;Common&#34;, &#34;Fake&#34;]
+
+        assert monster.languages == [&#34;Common&#34;, &#34;Fake&#34;]
+        assert len(monster.languages) == 2
+
+    def test_challenge(self) -&gt; None:
+        &#34;&#34;&#34;Testing challenge setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.challenge == &#34;&#34;
+
+        monster.challenge = &#34;1 (200 XP)&#34;
+
+        assert monster.challenge == &#34;1 (200 XP)&#34;
+
+    def test_cr(self) -&gt; None:
+        &#34;&#34;&#34;Testing cr setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.cr == 0.0
+
+        monster.cr = 1.0
+
+        assert monster.cr == 1.0
+
+    # Testing mods
+    @pytest.mark.parametrize(&#34;strength, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+    def test_strength_mod(self, strength: int, value: int) -&gt; None:
+        &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+        monster = Monster()
+        monster.strength = strength
+        assert monster.strength_mod() == value
+
+    @pytest.mark.parametrize(&#34;dexterity, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+    def test_dexterity_mod(self, dexterity: int, value: int) -&gt; None:
+        &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+        monster = Monster()
+        monster.dexterity = dexterity
+        assert monster.dexterity_mod() == value
+
+    @pytest.mark.parametrize(&#34;con, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+    def test_con_mod(self, con: int, value: int) -&gt; None:
+        &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+        monster = Monster()
+        monster.constitution = con
+        assert monster.constitution_mod() == value
+
+    @pytest.mark.parametrize(&#34;intelligence, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+    def test_intelligence_mod(self, intelligence: int, value: int) -&gt; None:
+        &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+        monster = Monster()
+        monster.intelligence = intelligence
+        assert monster.intelligence_mod() == value
+
+    @pytest.mark.parametrize(&#34;wisdom, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+    def test_wisdom_mod(self, wisdom: int, value: int) -&gt; None:
+        &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+        monster = Monster()
+        monster.wisdom = wisdom
+        assert monster.wisdom_mod() == value
+
+    @pytest.mark.parametrize(&#34;charisma, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+    def test_charisma_mod(self, charisma: int, value: int) -&gt; None:
+        &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+        monster = Monster()
+        monster.charisma = charisma
+        assert monster.charisma_mod() == value
+
+    def test_saving_orig_stats_change_saved_stats(self) -&gt; None:
+        &#34;&#34;&#34;Testing if saving original correctly.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.save_original_stats()
+        monster.armor_class = 20
+        monster.total_hit_points = 50
+        monster.strength = 20
+        monster.cr = 5.0
+
+        monster.difficulty = Difficulty.BOSS
+
+        assert monster.armor_class == 17
+        assert monster.total_hit_points == 30
+        assert monster.strength == 16
+        assert monster.cr == 3.0
+
+    def test_base_difficulty(self) -&gt; None:
+        &#34;&#34;&#34;Testing base difficulty.&#34;&#34;&#34;
+        monster = Monster()
+        assert monster.difficulty == Difficulty.NORMAL
+
+    def test_change_to_minion_difficulty(self) -&gt; None:
+        &#34;&#34;&#34;Changes difficulty to minion.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.save_original_stats()
+        monster.difficulty = Difficulty.MINION
+        assert monster.difficulty == Difficulty.MINION
+        assert monster.armor_class == 13
+        assert monster.total_hit_points == 10
+        assert monster.current_hit_points == 10
+        assert monster.strength == 12
+        assert monster.dexterity == 11
+        assert monster.constitution == 10
+        assert monster.intelligence == 8
+        assert monster.wisdom == 6
+        assert monster.charisma == 5
+        assert monster.cr == 0.125
+
+    def test_change_to_boss_difficulty(self) -&gt; None:
+        &#34;&#34;&#34;Changes difficulty to boss.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.save_original_stats()
+        monster.difficulty = Difficulty.BOSS
+        assert monster.difficulty == Difficulty.BOSS
+        assert monster.armor_class == 17
+        assert monster.total_hit_points == 30
+        assert monster.current_hit_points == 30
+        assert monster.strength == 16
+        assert monster.dexterity == 15
+        assert monster.constitution == 14
+        assert monster.intelligence == 12
+        assert monster.wisdom == 10
+        assert monster.charisma == 9
+        assert monster.cr == 3.0
+
+    def test_change_back_to_normal_difficulty(self) -&gt; None:
+        &#34;&#34;&#34;Changes difficulty to normal.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.save_original_stats()
+        monster.difficulty = Difficulty.BOSS
+        monster.difficulty = Difficulty.NORMAL
+        assert monster.difficulty == Difficulty.NORMAL
+        assert monster.armor_class == 15
+        assert monster.total_hit_points == 20
+        assert monster.current_hit_points == 20
+        assert monster.strength == 14
+        assert monster.dexterity == 13
+        assert monster.constitution == 12
+        assert monster.intelligence == 10
+        assert monster.wisdom == 8
+        assert monster.charisma == 7
+        assert monster.cr == 1.0
+
+    def test_minion_to_boss_difficulty(self) -&gt; None:
+        &#34;&#34;&#34;Changes difficulty from minion to boss.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.save_original_stats()
+        monster.difficulty = Difficulty.MINION
+        monster.difficulty = Difficulty.BOSS
+        assert monster.difficulty == Difficulty.BOSS
+        assert monster.armor_class == 17
+        assert monster.total_hit_points == 30
+        assert monster.current_hit_points == 30
+
+    def test_same_difficulty_not_change_stats(self) -&gt; None:
+        &#34;&#34;&#34;Changes same difficulty doesn&#39;t change stats.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.save_original_stats()
+        monster.difficulty = Difficulty.BOSS
+        original_hp = monster.total_hit_points
+        original_ac = monster.armor_class
+        monster.difficulty = Difficulty.BOSS
+        assert monster.total_hit_points == original_hp
+        assert monster.armor_class == original_ac
+
+    def test_string_rep(self) -&gt; None:
+        &#34;&#34;&#34;Testing string rep.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        assert str(monster) == (
+          &#34;Name: Fake\n&#34;
+          &#34;Difficulty: Normal\n&#34;
+          &#34;CR: 1.0&#34;
+        )
+
+    def test_monsters_are_same(self) -&gt; None:
+        &#34;&#34;&#34;Testing if monsters are the same.&#34;&#34;&#34;
+        monster1 = self.fake_monster()
+        monster2 = self.fake_monster()
+        assert monster1 == monster2
+
+    def test_different_monsters_not_same(self) -&gt; None:
+        &#34;&#34;&#34;Different monsters are not the same.&#34;&#34;&#34;
+        monster1 = self.fake_monster()
+        monster2 = self.fake_monster()
+        monster1.name = &#34;Faker * 2&#34;
+        assert monster1 != monster2
+
+    def test_monsters_different_attr_not_same(self) -&gt; None:
+        &#34;&#34;&#34;Testing if monsters with different attr not same.&#34;&#34;&#34;
+        monster1 = self.fake_monster()
+        monster2 = self.fake_monster()
+        monster2.save_original_stats()
+        monster2.difficulty = Difficulty.BOSS
+        assert monster1 != monster2
+
+    def test_damage_immunities(self) -&gt; None:
+        &#34;&#34;&#34;Testing damage immunities setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.damage_immunities == &#34;&#34;
+
+        monster.damage_immunities = &#34;Fire, Poison&#34;
+
+        assert monster.damage_immunities == &#34;Fire, Poison&#34;
+
+    def test_condition_immunities(self) -&gt; None:
+        &#34;&#34;&#34;Testing condition immunities setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.condition_immunities == &#34;&#34;
+
+        monster.condition_immunities = &#34;Charmed, Frightened&#34;
+
+        assert monster.condition_immunities == &#34;Charmed, Frightened&#34;
+
+    def test_traits(self) -&gt; None:
+        &#34;&#34;&#34;Testing traits setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.traits == &#34;&#34;
+
+        monster.traits = &#34;Antimagic Susceptibility&#34;
+
+        assert monster.traits == &#34;Antimagic Susceptibility&#34;
+
+    def test_actions(self) -&gt; None:
+        &#34;&#34;&#34;Testing actions setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.actions == &#34;&#34;
+
+        monster.actions = &#34;Multiattack&#34;
+
+        assert monster.actions == &#34;Multiattack&#34;
+
+    def test_damage_resistances(self) -&gt; None:
+        &#34;&#34;&#34;Testing damage resistances setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.damage_resistances == &#34;&#34;
+
+        monster.damage_resistances = &#34;Cold, Fire&#34;
+
+        assert monster.damage_resistances == &#34;Cold, Fire&#34;
+
+    def test_damage_vulnerabilities(self) -&gt; None:
+        &#34;&#34;&#34;Testing damage vulnerabilities setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.damage_vulnerabilities == &#34;&#34;
+
+        monster.damage_vulnerabilities = &#34;Radiant&#34;
+
+        assert monster.damage_vulnerabilities == &#34;Radiant&#34;
+
+    def test_legendary_actions(self) -&gt; None:
+        &#34;&#34;&#34;Testing legendary actions setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.legendary_actions == &#34;&#34;
+
+        monster.legendary_actions = &#34;Tail Attack&#34;
+
+        assert monster.legendary_actions == &#34;Tail Attack&#34;
+
+    def test_saving_throws(self) -&gt; None:
+        &#34;&#34;&#34;Testing saving throws setter/getter.&#34;&#34;&#34;
+        monster = Monster()
+
+        assert monster.saving_throws == &#34;&#34;
+
+        monster.saving_throws = &#34;DEX +5, CON +10&#34;
+
+        assert monster.saving_throws == &#34;DEX +5, CON +10&#34;
+
+    def test_difficulty_without_saved_stats(self) -&gt; None:
+        &#34;&#34;&#34;Testing difficulty change without saved stats.&#34;&#34;&#34;
+        monster = self.fake_monster()
+
+        with pytest.raises(ValueError):
+            monster.difficulty = Difficulty.BOSS
+
+    def test_monsters_different_traits_not_same(self) -&gt; None:
+        &#34;&#34;&#34;Testing if monsters with different traits are not the same.&#34;&#34;&#34;
+        monster1 = self.fake_monster()
+        monster2 = self.fake_monster()
+
+        monster2.traits = &#34;Different Trait&#34;
+
+        assert monster1 != monster2
+
+    def test_current_hit_points(self) -&gt; None:
+        &#34;&#34;&#34;Testing getter and setter.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        assert monster.current_hit_points == 20
+        monster.current_hit_points = 10
+        assert monster.current_hit_points == 10
+
+    def test_current_hit_points_cant_go_over_total(self) -&gt; None:
+        &#34;&#34;&#34;Testing current HP can&#39;t go over total.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.current_hit_points = 100
+        assert monster.current_hit_points == 20
+
+    def test_current_hit_points_not_negative(self) -&gt; None:
+        &#34;&#34;&#34;Testing current HP can&#39;t be negative.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.current_hit_points = -10
+        assert monster.current_hit_points == 20
+
+    def test_current_hit_points_zero(self) -&gt; None:
+        &#34;&#34;&#34;Testing can be zero.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.current_hit_points = 0
+        assert monster.current_hit_points == 0
+
+    def test_total_hp_sets_current_hp(self) -&gt; None:
+        &#34;&#34;&#34;Testing total HP sets current HP.&#34;&#34;&#34;
+        monster = self.fake_monster()
+        monster.total_hit_points = 100
+        assert monster.total_hit_points == 100
+        assert monster.current_hit_points == 100
+
+    def test_current_hp_without_total_hp(self) -&gt; None:
+        &#34;&#34;&#34;Tests if current will assign with a total of None.&#34;&#34;&#34;
+        monster = Monster()
+        monster.current_hit_points = 10
+        assert monster.current_hit_points == 0</code></pre>
+</details>
+<div class="desc"><p>Testing monster.</p></div>
+<h3>Methods</h3>
+<dl>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.fake_monster"><code class="name flex">
+<span>def <span class="ident">fake_monster</span></span>(<span>self) ‑> MonsterEncounter.monsterencounter.data.monsters.Monster.Monster</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def fake_monster(self) -&gt; Monster:
+    &#34;&#34;&#34;Fake monster for testing use.&#34;&#34;&#34;
+    monster = Monster()
+    monster.name = &#34;Fake&#34;
+    monster.meta = &#34;Small humanoid&#34;
+    monster.types = &#34;Humanoid&#34;
+    monster.armor_class = 15
+    monster.total_hit_points = 20
+    monster.speed = 30
+
+    monster.strength = 14
+    monster.dexterity = 13
+    monster.constitution = 12
+    monster.intelligence = 10
+    monster.wisdom = 8
+    monster.charisma = 7
+
+    monster.skills = &#34;Skill +4&#34;
+    monster.senses = &#34;Darkvision 60 ft.&#34;
+    monster.languages = &#34;Common, Fake&#34;
+    monster.challenge = &#34;1 (200 XP)&#34;
+    monster.cr = 1.0
+    monster.damage_immunities = &#34;Poison&#34;
+    monster.condition_immunities = &#34;Charmed&#34;
+    monster.traits = &#34;Antimagic Susceptibility&#34;
+    monster.actions = &#34;Multiattack&#34;
+    monster.damage_resistances = &#34;Cold&#34;
+    monster.damage_vulnerabilities = &#34;Fire&#34;
+    monster.legendary_actions = &#34;Tail Attack&#34;
+    monster.saving_throws = &#34;DEX +5, CON +10&#34;
+
+    return monster</code></pre>
+</details>
+<div class="desc"><p>Fake monster for testing use.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_actions"><code class="name flex">
+<span>def <span class="ident">test_actions</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_actions(self) -&gt; None:
+    &#34;&#34;&#34;Testing actions setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.actions == &#34;&#34;
+
+    monster.actions = &#34;Multiattack&#34;
+
+    assert monster.actions == &#34;Multiattack&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing actions setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_armor_class"><code class="name flex">
+<span>def <span class="ident">test_armor_class</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_armor_class(self) -&gt; None:
+    &#34;&#34;&#34;Testing armor class setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.armor_class == 0
+
+    monster.armor_class = 15
+
+    assert monster.armor_class == 15</code></pre>
+</details>
+<div class="desc"><p>Testing armor class setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_base_difficulty"><code class="name flex">
+<span>def <span class="ident">test_base_difficulty</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_base_difficulty(self) -&gt; None:
+    &#34;&#34;&#34;Testing base difficulty.&#34;&#34;&#34;
+    monster = Monster()
+    assert monster.difficulty == Difficulty.NORMAL</code></pre>
+</details>
+<div class="desc"><p>Testing base difficulty.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_challenge"><code class="name flex">
+<span>def <span class="ident">test_challenge</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_challenge(self) -&gt; None:
+    &#34;&#34;&#34;Testing challenge setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.challenge == &#34;&#34;
+
+    monster.challenge = &#34;1 (200 XP)&#34;
+
+    assert monster.challenge == &#34;1 (200 XP)&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing challenge setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_back_to_normal_difficulty"><code class="name flex">
+<span>def <span class="ident">test_change_back_to_normal_difficulty</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_change_back_to_normal_difficulty(self) -&gt; None:
+    &#34;&#34;&#34;Changes difficulty to normal.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.save_original_stats()
+    monster.difficulty = Difficulty.BOSS
+    monster.difficulty = Difficulty.NORMAL
+    assert monster.difficulty == Difficulty.NORMAL
+    assert monster.armor_class == 15
+    assert monster.total_hit_points == 20
+    assert monster.current_hit_points == 20
+    assert monster.strength == 14
+    assert monster.dexterity == 13
+    assert monster.constitution == 12
+    assert monster.intelligence == 10
+    assert monster.wisdom == 8
+    assert monster.charisma == 7
+    assert monster.cr == 1.0</code></pre>
+</details>
+<div class="desc"><p>Changes difficulty to normal.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_to_boss_difficulty"><code class="name flex">
+<span>def <span class="ident">test_change_to_boss_difficulty</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_change_to_boss_difficulty(self) -&gt; None:
+    &#34;&#34;&#34;Changes difficulty to boss.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.save_original_stats()
+    monster.difficulty = Difficulty.BOSS
+    assert monster.difficulty == Difficulty.BOSS
+    assert monster.armor_class == 17
+    assert monster.total_hit_points == 30
+    assert monster.current_hit_points == 30
+    assert monster.strength == 16
+    assert monster.dexterity == 15
+    assert monster.constitution == 14
+    assert monster.intelligence == 12
+    assert monster.wisdom == 10
+    assert monster.charisma == 9
+    assert monster.cr == 3.0</code></pre>
+</details>
+<div class="desc"><p>Changes difficulty to boss.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_to_minion_difficulty"><code class="name flex">
+<span>def <span class="ident">test_change_to_minion_difficulty</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_change_to_minion_difficulty(self) -&gt; None:
+    &#34;&#34;&#34;Changes difficulty to minion.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.save_original_stats()
+    monster.difficulty = Difficulty.MINION
+    assert monster.difficulty == Difficulty.MINION
+    assert monster.armor_class == 13
+    assert monster.total_hit_points == 10
+    assert monster.current_hit_points == 10
+    assert monster.strength == 12
+    assert monster.dexterity == 11
+    assert monster.constitution == 10
+    assert monster.intelligence == 8
+    assert monster.wisdom == 6
+    assert monster.charisma == 5
+    assert monster.cr == 0.125</code></pre>
+</details>
+<div class="desc"><p>Changes difficulty to minion.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_charisma"><code class="name flex">
+<span>def <span class="ident">test_charisma</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_charisma(self) -&gt; None:
+    &#34;&#34;&#34;Testing charisma setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.charisma == 0
+
+    monster.charisma = 9
+
+    assert monster.charisma == 9</code></pre>
+</details>
+<div class="desc"><p>Testing charisma setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_charisma_mod"><code class="name flex">
+<span>def <span class="ident">test_charisma_mod</span></span>(<span>self, charisma: int, value: int) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;charisma, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+def test_charisma_mod(self, charisma: int, value: int) -&gt; None:
+    &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+    monster = Monster()
+    monster.charisma = charisma
+    assert monster.charisma_mod() == value</code></pre>
+</details>
+<div class="desc"><p>Testing mod values.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_con_mod"><code class="name flex">
+<span>def <span class="ident">test_con_mod</span></span>(<span>self, con: int, value: int) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;con, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+def test_con_mod(self, con: int, value: int) -&gt; None:
+    &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+    monster = Monster()
+    monster.constitution = con
+    assert monster.constitution_mod() == value</code></pre>
+</details>
+<div class="desc"><p>Testing mod values.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_condition_immunities"><code class="name flex">
+<span>def <span class="ident">test_condition_immunities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_condition_immunities(self) -&gt; None:
+    &#34;&#34;&#34;Testing condition immunities setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.condition_immunities == &#34;&#34;
+
+    monster.condition_immunities = &#34;Charmed, Frightened&#34;
+
+    assert monster.condition_immunities == &#34;Charmed, Frightened&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing condition immunities setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_constitution"><code class="name flex">
+<span>def <span class="ident">test_constitution</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_constitution(self) -&gt; None:
+    &#34;&#34;&#34;Testing constitution setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.constitution == 0
+
+    monster.constitution = 13
+
+    assert monster.constitution == 13</code></pre>
+</details>
+<div class="desc"><p>Testing constitution setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_cr"><code class="name flex">
+<span>def <span class="ident">test_cr</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_cr(self) -&gt; None:
+    &#34;&#34;&#34;Testing cr setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.cr == 0.0
+
+    monster.cr = 1.0
+
+    assert monster.cr == 1.0</code></pre>
+</details>
+<div class="desc"><p>Testing cr setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points"><code class="name flex">
+<span>def <span class="ident">test_current_hit_points</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hit_points(self) -&gt; None:
+    &#34;&#34;&#34;Testing getter and setter.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    assert monster.current_hit_points == 20
+    monster.current_hit_points = 10
+    assert monster.current_hit_points == 10</code></pre>
+</details>
+<div class="desc"><p>Testing getter and setter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_cant_go_over_total"><code class="name flex">
+<span>def <span class="ident">test_current_hit_points_cant_go_over_total</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hit_points_cant_go_over_total(self) -&gt; None:
+    &#34;&#34;&#34;Testing current HP can&#39;t go over total.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.current_hit_points = 100
+    assert monster.current_hit_points == 20</code></pre>
+</details>
+<div class="desc"><p>Testing current HP can't go over total.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_not_negative"><code class="name flex">
+<span>def <span class="ident">test_current_hit_points_not_negative</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hit_points_not_negative(self) -&gt; None:
+    &#34;&#34;&#34;Testing current HP can&#39;t be negative.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.current_hit_points = -10
+    assert monster.current_hit_points == 20</code></pre>
+</details>
+<div class="desc"><p>Testing current HP can't be negative.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_zero"><code class="name flex">
+<span>def <span class="ident">test_current_hit_points_zero</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hit_points_zero(self) -&gt; None:
+    &#34;&#34;&#34;Testing can be zero.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.current_hit_points = 0
+    assert monster.current_hit_points == 0</code></pre>
+</details>
+<div class="desc"><p>Testing can be zero.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hp_without_total_hp"><code class="name flex">
+<span>def <span class="ident">test_current_hp_without_total_hp</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hp_without_total_hp(self) -&gt; None:
+    &#34;&#34;&#34;Tests if current will assign with a total of None.&#34;&#34;&#34;
+    monster = Monster()
+    monster.current_hit_points = 10
+    assert monster.current_hit_points == 0</code></pre>
+</details>
+<div class="desc"><p>Tests if current will assign with a total of None.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_immunities"><code class="name flex">
+<span>def <span class="ident">test_damage_immunities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_damage_immunities(self) -&gt; None:
+    &#34;&#34;&#34;Testing damage immunities setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.damage_immunities == &#34;&#34;
+
+    monster.damage_immunities = &#34;Fire, Poison&#34;
+
+    assert monster.damage_immunities == &#34;Fire, Poison&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing damage immunities setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_resistances"><code class="name flex">
+<span>def <span class="ident">test_damage_resistances</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_damage_resistances(self) -&gt; None:
+    &#34;&#34;&#34;Testing damage resistances setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.damage_resistances == &#34;&#34;
+
+    monster.damage_resistances = &#34;Cold, Fire&#34;
+
+    assert monster.damage_resistances == &#34;Cold, Fire&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing damage resistances setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_vulnerabilities"><code class="name flex">
+<span>def <span class="ident">test_damage_vulnerabilities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_damage_vulnerabilities(self) -&gt; None:
+    &#34;&#34;&#34;Testing damage vulnerabilities setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.damage_vulnerabilities == &#34;&#34;
+
+    monster.damage_vulnerabilities = &#34;Radiant&#34;
+
+    assert monster.damage_vulnerabilities == &#34;Radiant&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing damage vulnerabilities setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_dexterity"><code class="name flex">
+<span>def <span class="ident">test_dexterity</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_dexterity(self) -&gt; None:
+    &#34;&#34;&#34;Testing dexterity setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.dexterity == 0
+
+    monster.dexterity = 12
+
+    assert monster.dexterity == 12</code></pre>
+</details>
+<div class="desc"><p>Testing dexterity setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_dexterity_mod"><code class="name flex">
+<span>def <span class="ident">test_dexterity_mod</span></span>(<span>self, dexterity: int, value: int) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;dexterity, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+def test_dexterity_mod(self, dexterity: int, value: int) -&gt; None:
+    &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+    monster = Monster()
+    monster.dexterity = dexterity
+    assert monster.dexterity_mod() == value</code></pre>
+</details>
+<div class="desc"><p>Testing mod values.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_different_monsters_not_same"><code class="name flex">
+<span>def <span class="ident">test_different_monsters_not_same</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_different_monsters_not_same(self) -&gt; None:
+    &#34;&#34;&#34;Different monsters are not the same.&#34;&#34;&#34;
+    monster1 = self.fake_monster()
+    monster2 = self.fake_monster()
+    monster1.name = &#34;Faker * 2&#34;
+    assert monster1 != monster2</code></pre>
+</details>
+<div class="desc"><p>Different monsters are not the same.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_difficulty_without_saved_stats"><code class="name flex">
+<span>def <span class="ident">test_difficulty_without_saved_stats</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_difficulty_without_saved_stats(self) -&gt; None:
+    &#34;&#34;&#34;Testing difficulty change without saved stats.&#34;&#34;&#34;
+    monster = self.fake_monster()
+
+    with pytest.raises(ValueError):
+        monster.difficulty = Difficulty.BOSS</code></pre>
+</details>
+<div class="desc"><p>Testing difficulty change without saved stats.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_initialize_with_base_values"><code class="name flex">
+<span>def <span class="ident">test_initialize_with_base_values</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_initialize_with_base_values(self) -&gt; None:
+    &#34;&#34;&#34;Init sets values.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.name == &#34;&#34;
+    assert monster.meta == &#34;&#34;
+    assert monster.types == &#34;&#34;
+    assert monster.armor_class == 0
+    assert monster.total_hit_points == 0
+    assert monster.current_hit_points == 0
+    assert monster.speed == 0
+    assert monster.strength == 0
+    assert monster.dexterity == 0
+    assert monster.constitution == 0
+    assert monster.intelligence == 0
+    assert monster.wisdom == 0
+    assert monster.charisma == 0
+    assert monster.skills == &#34;&#34;
+    assert monster.senses == &#34;&#34;
+    assert monster.languages == &#34;&#34;
+    assert monster.challenge == &#34;&#34;
+    assert monster.cr == 0.0
+    assert monster.difficulty == Difficulty.NORMAL
+    assert monster.damage_immunities == &#34;&#34;
+    assert monster.condition_immunities == &#34;&#34;
+    assert monster.traits == &#34;&#34;
+    assert monster.actions == &#34;&#34;
+    assert monster.damage_resistances == &#34;&#34;
+    assert monster.damage_vulnerabilities == &#34;&#34;
+    assert monster.legendary_actions == &#34;&#34;
+    assert monster.saving_throws == &#34;&#34;</code></pre>
+</details>
+<div class="desc"><p>Init sets values.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_intelligence"><code class="name flex">
+<span>def <span class="ident">test_intelligence</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_intelligence(self) -&gt; None:
+    &#34;&#34;&#34;Testing intelligence setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.intelligence == 0
+
+    monster.intelligence = 10
+
+    assert monster.intelligence == 10</code></pre>
+</details>
+<div class="desc"><p>Testing intelligence setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_intelligence_mod"><code class="name flex">
+<span>def <span class="ident">test_intelligence_mod</span></span>(<span>self, intelligence: int, value: int) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;intelligence, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+def test_intelligence_mod(self, intelligence: int, value: int) -&gt; None:
+    &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+    monster = Monster()
+    monster.intelligence = intelligence
+    assert monster.intelligence_mod() == value</code></pre>
+</details>
+<div class="desc"><p>Testing mod values.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_languages"><code class="name flex">
+<span>def <span class="ident">test_languages</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_languages(self) -&gt; None:
+    &#34;&#34;&#34;Testing languages setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.languages == &#34;&#34;
+
+    monster.languages = [&#34;Common&#34;, &#34;Fake&#34;]
+
+    assert monster.languages == [&#34;Common&#34;, &#34;Fake&#34;]
+    assert len(monster.languages) == 2</code></pre>
+</details>
+<div class="desc"><p>Testing languages setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_legendary_actions"><code class="name flex">
+<span>def <span class="ident">test_legendary_actions</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_legendary_actions(self) -&gt; None:
+    &#34;&#34;&#34;Testing legendary actions setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.legendary_actions == &#34;&#34;
+
+    monster.legendary_actions = &#34;Tail Attack&#34;
+
+    assert monster.legendary_actions == &#34;Tail Attack&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing legendary actions setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_meta"><code class="name flex">
+<span>def <span class="ident">test_meta</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_meta(self) -&gt; None:
+    &#34;&#34;&#34;Testing meta setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.meta == &#34;&#34;
+
+    monster.meta = &#34;Small humanoid&#34;
+
+    assert monster.meta == &#34;Small humanoid&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing meta setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_minion_to_boss_difficulty"><code class="name flex">
+<span>def <span class="ident">test_minion_to_boss_difficulty</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_minion_to_boss_difficulty(self) -&gt; None:
+    &#34;&#34;&#34;Changes difficulty from minion to boss.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.save_original_stats()
+    monster.difficulty = Difficulty.MINION
+    monster.difficulty = Difficulty.BOSS
+    assert monster.difficulty == Difficulty.BOSS
+    assert monster.armor_class == 17
+    assert monster.total_hit_points == 30
+    assert monster.current_hit_points == 30</code></pre>
+</details>
+<div class="desc"><p>Changes difficulty from minion to boss.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_are_same"><code class="name flex">
+<span>def <span class="ident">test_monsters_are_same</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monsters_are_same(self) -&gt; None:
+    &#34;&#34;&#34;Testing if monsters are the same.&#34;&#34;&#34;
+    monster1 = self.fake_monster()
+    monster2 = self.fake_monster()
+    assert monster1 == monster2</code></pre>
+</details>
+<div class="desc"><p>Testing if monsters are the same.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_different_attr_not_same"><code class="name flex">
+<span>def <span class="ident">test_monsters_different_attr_not_same</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monsters_different_attr_not_same(self) -&gt; None:
+    &#34;&#34;&#34;Testing if monsters with different attr not same.&#34;&#34;&#34;
+    monster1 = self.fake_monster()
+    monster2 = self.fake_monster()
+    monster2.save_original_stats()
+    monster2.difficulty = Difficulty.BOSS
+    assert monster1 != monster2</code></pre>
+</details>
+<div class="desc"><p>Testing if monsters with different attr not same.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_different_traits_not_same"><code class="name flex">
+<span>def <span class="ident">test_monsters_different_traits_not_same</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monsters_different_traits_not_same(self) -&gt; None:
+    &#34;&#34;&#34;Testing if monsters with different traits are not the same.&#34;&#34;&#34;
+    monster1 = self.fake_monster()
+    monster2 = self.fake_monster()
+
+    monster2.traits = &#34;Different Trait&#34;
+
+    assert monster1 != monster2</code></pre>
+</details>
+<div class="desc"><p>Testing if monsters with different traits are not the same.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_name"><code class="name flex">
+<span>def <span class="ident">test_name</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_name(self) -&gt; None:
+    &#34;&#34;&#34;Testing name setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.name == &#34;&#34;
+
+    monster.name = &#34;Fake&#34;
+
+    assert monster.name == &#34;Fake&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing name setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_same_difficulty_not_change_stats"><code class="name flex">
+<span>def <span class="ident">test_same_difficulty_not_change_stats</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_same_difficulty_not_change_stats(self) -&gt; None:
+    &#34;&#34;&#34;Changes same difficulty doesn&#39;t change stats.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.save_original_stats()
+    monster.difficulty = Difficulty.BOSS
+    original_hp = monster.total_hit_points
+    original_ac = monster.armor_class
+    monster.difficulty = Difficulty.BOSS
+    assert monster.total_hit_points == original_hp
+    assert monster.armor_class == original_ac</code></pre>
+</details>
+<div class="desc"><p>Changes same difficulty doesn't change stats.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_saving_orig_stats_change_saved_stats"><code class="name flex">
+<span>def <span class="ident">test_saving_orig_stats_change_saved_stats</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_saving_orig_stats_change_saved_stats(self) -&gt; None:
+    &#34;&#34;&#34;Testing if saving original correctly.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.save_original_stats()
+    monster.armor_class = 20
+    monster.total_hit_points = 50
+    monster.strength = 20
+    monster.cr = 5.0
+
+    monster.difficulty = Difficulty.BOSS
+
+    assert monster.armor_class == 17
+    assert monster.total_hit_points == 30
+    assert monster.strength == 16
+    assert monster.cr == 3.0</code></pre>
+</details>
+<div class="desc"><p>Testing if saving original correctly.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_saving_throws"><code class="name flex">
+<span>def <span class="ident">test_saving_throws</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_saving_throws(self) -&gt; None:
+    &#34;&#34;&#34;Testing saving throws setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.saving_throws == &#34;&#34;
+
+    monster.saving_throws = &#34;DEX +5, CON +10&#34;
+
+    assert monster.saving_throws == &#34;DEX +5, CON +10&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing saving throws setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_senses"><code class="name flex">
+<span>def <span class="ident">test_senses</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_senses(self) -&gt; None:
+    &#34;&#34;&#34;Testing senses setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.senses == &#34;&#34;
+
+    monster.senses = [&#34;Darkvision 60 ft.&#34;]
+
+    assert monster.senses == [&#34;Darkvision 60 ft.&#34;]
+    assert len(monster.senses) == 1</code></pre>
+</details>
+<div class="desc"><p>Testing senses setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_skills"><code class="name flex">
+<span>def <span class="ident">test_skills</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_skills(self) -&gt; None:
+    &#34;&#34;&#34;Testing skills setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.skills == &#34;&#34;
+
+    monster.skills = [&#34;Skill +4&#34;]
+
+    assert monster.skills == [&#34;Skill +4&#34;]
+    assert len(monster.skills) == 1</code></pre>
+</details>
+<div class="desc"><p>Testing skills setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_speed"><code class="name flex">
+<span>def <span class="ident">test_speed</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_speed(self) -&gt; None:
+    &#34;&#34;&#34;Testing speed setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.speed == 0
+
+    monster.speed = 30
+
+    assert monster.speed == 30</code></pre>
+</details>
+<div class="desc"><p>Testing speed setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_strength"><code class="name flex">
+<span>def <span class="ident">test_strength</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_strength(self) -&gt; None:
+    &#34;&#34;&#34;Testing strength setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.strength == 0
+
+    monster.strength = 14
+
+    assert monster.strength == 14</code></pre>
+</details>
+<div class="desc"><p>Testing strength setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_strength_mod"><code class="name flex">
+<span>def <span class="ident">test_strength_mod</span></span>(<span>self, strength: int, value: int) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;strength, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+def test_strength_mod(self, strength: int, value: int) -&gt; None:
+    &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+    monster = Monster()
+    monster.strength = strength
+    assert monster.strength_mod() == value</code></pre>
+</details>
+<div class="desc"><p>Testing mod values.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_string_rep"><code class="name flex">
+<span>def <span class="ident">test_string_rep</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_string_rep(self) -&gt; None:
+    &#34;&#34;&#34;Testing string rep.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    assert str(monster) == (
+      &#34;Name: Fake\n&#34;
+      &#34;Difficulty: Normal\n&#34;
+      &#34;CR: 1.0&#34;
+    )</code></pre>
+</details>
+<div class="desc"><p>Testing string rep.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_total_hp_sets_current_hp"><code class="name flex">
+<span>def <span class="ident">test_total_hp_sets_current_hp</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_total_hp_sets_current_hp(self) -&gt; None:
+    &#34;&#34;&#34;Testing total HP sets current HP.&#34;&#34;&#34;
+    monster = self.fake_monster()
+    monster.total_hit_points = 100
+    assert monster.total_hit_points == 100
+    assert monster.current_hit_points == 100</code></pre>
+</details>
+<div class="desc"><p>Testing total HP sets current HP.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_traits"><code class="name flex">
+<span>def <span class="ident">test_traits</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_traits(self) -&gt; None:
+    &#34;&#34;&#34;Testing traits setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.traits == &#34;&#34;
+
+    monster.traits = &#34;Antimagic Susceptibility&#34;
+
+    assert monster.traits == &#34;Antimagic Susceptibility&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing traits setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_types"><code class="name flex">
+<span>def <span class="ident">test_types</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_types(self) -&gt; None:
+    &#34;&#34;&#34;Testing types setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.types == &#34;&#34;
+
+    monster.types = &#34;Humanoid&#34;
+
+    assert monster.types == &#34;Humanoid&#34;</code></pre>
+</details>
+<div class="desc"><p>Testing types setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_wisdom"><code class="name flex">
+<span>def <span class="ident">test_wisdom</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_wisdom(self) -&gt; None:
+    &#34;&#34;&#34;Testing wisdom setter/getter.&#34;&#34;&#34;
+    monster = Monster()
+
+    assert monster.wisdom == 0
+
+    monster.wisdom = 8
+
+    assert monster.wisdom == 8</code></pre>
+</details>
+<div class="desc"><p>Testing wisdom setter/getter.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_wisdom_mod"><code class="name flex">
+<span>def <span class="ident">test_wisdom_mod</span></span>(<span>self, wisdom: int, value: int) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;wisdom, value&#34;, [(14, 2), (13, 1), (11, 0), (9, -1), (7, -2)])
+def test_wisdom_mod(self, wisdom: int, value: int) -&gt; None:
+    &#34;&#34;&#34;Testing mod values.&#34;&#34;&#34;
+    monster = Monster()
+    monster.wisdom = wisdom
+    assert monster.wisdom_mod() == value</code></pre>
+</details>
+<div class="desc"><p>Testing mod values.</p></div>
+</dd>
+</dl>
+</dd>
+</dl>
+</section>
+</article>
+<nav id="sidebar">
+<div class="toc">
+<ul></ul>
+</div>
+<ul id="index">
+<li><h3>Super-module</h3>
+<ul>
+<li><code><a title="python.test.monsterencounter.data.testMonsters" href="index.html">python.test.monsterencounter.data.testMonsters</a></code></li>
+</ul>
+</li>
+<li><h3><a href="#header-classes">Classes</a></h3>
+<ul>
+<li>
+<h4><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster">TestMonster</a></code></h4>
+<ul class="">
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.fake_monster" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.fake_monster">fake_monster</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_actions" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_actions">test_actions</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_armor_class" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_armor_class">test_armor_class</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_base_difficulty" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_base_difficulty">test_base_difficulty</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_challenge" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_challenge">test_challenge</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_back_to_normal_difficulty" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_back_to_normal_difficulty">test_change_back_to_normal_difficulty</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_to_boss_difficulty" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_to_boss_difficulty">test_change_to_boss_difficulty</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_to_minion_difficulty" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_change_to_minion_difficulty">test_change_to_minion_difficulty</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_charisma" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_charisma">test_charisma</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_charisma_mod" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_charisma_mod">test_charisma_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_con_mod" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_con_mod">test_con_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_condition_immunities" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_condition_immunities">test_condition_immunities</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_constitution" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_constitution">test_constitution</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_cr" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_cr">test_cr</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points">test_current_hit_points</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_cant_go_over_total" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_cant_go_over_total">test_current_hit_points_cant_go_over_total</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_not_negative" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_not_negative">test_current_hit_points_not_negative</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_zero" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hit_points_zero">test_current_hit_points_zero</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hp_without_total_hp" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_current_hp_without_total_hp">test_current_hp_without_total_hp</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_immunities" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_immunities">test_damage_immunities</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_resistances" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_resistances">test_damage_resistances</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_vulnerabilities" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_damage_vulnerabilities">test_damage_vulnerabilities</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_dexterity" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_dexterity">test_dexterity</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_dexterity_mod" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_dexterity_mod">test_dexterity_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_different_monsters_not_same" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_different_monsters_not_same">test_different_monsters_not_same</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_difficulty_without_saved_stats" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_difficulty_without_saved_stats">test_difficulty_without_saved_stats</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_initialize_with_base_values" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_initialize_with_base_values">test_initialize_with_base_values</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_intelligence" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_intelligence">test_intelligence</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_intelligence_mod" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_intelligence_mod">test_intelligence_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_languages" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_languages">test_languages</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_legendary_actions" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_legendary_actions">test_legendary_actions</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_meta" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_meta">test_meta</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_minion_to_boss_difficulty" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_minion_to_boss_difficulty">test_minion_to_boss_difficulty</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_are_same" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_are_same">test_monsters_are_same</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_different_attr_not_same" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_different_attr_not_same">test_monsters_different_attr_not_same</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_different_traits_not_same" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_monsters_different_traits_not_same">test_monsters_different_traits_not_same</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_name" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_name">test_name</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_same_difficulty_not_change_stats" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_same_difficulty_not_change_stats">test_same_difficulty_not_change_stats</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_saving_orig_stats_change_saved_stats" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_saving_orig_stats_change_saved_stats">test_saving_orig_stats_change_saved_stats</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_saving_throws" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_saving_throws">test_saving_throws</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_senses" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_senses">test_senses</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_skills" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_skills">test_skills</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_speed" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_speed">test_speed</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_strength" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_strength">test_strength</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_strength_mod" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_strength_mod">test_strength_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_string_rep" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_string_rep">test_string_rep</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_total_hp_sets_current_hp" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_total_hp_sets_current_hp">test_total_hp_sets_current_hp</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_traits" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_traits">test_traits</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_types" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_types">test_types</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_wisdom" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_wisdom">test_wisdom</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_wisdom_mod" href="#python.test.monsterencounter.data.testMonsters.test_Monster.TestMonster.test_wisdom_mod">test_wisdom_mod</a></code></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</main>
+<footer id="footer">
+<p>Generated by <a href="https://pdoc3.github.io/pdoc" title="pdoc: Python API documentation generator"><cite>pdoc</cite> 0.11.6</a>.</p>
+</footer>
+</body>
+</html>

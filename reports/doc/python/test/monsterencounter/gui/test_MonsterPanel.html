@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="generator" content="pdoc3 0.11.6">
+<title>python.test.monsterencounter.gui.test_MonsterPanel API documentation</title>
+<meta name="description" content="Testing MonsterPanel …">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/sanitize.min.css" integrity="sha512-y1dtMcuvtTMJc1yPgEqF0ZjQbhnc/bFhyvIyVNb9Zk5mIGtqVaAB1Ttl28su8AvFMOY0EwRbAe+HCLqj6W7/KA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/typography.min.css" integrity="sha512-Y1DYSb995BAfxobCkKepB1BqJJTPrOp3zPL74AWFugHHmmdcvO+C48WLrUOlhGMc0QG7AE3f7gmvvcrmX2fDoA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css" crossorigin>
+<style>:root{--highlight-color:#fe9}.flex{display:flex !important}body{line-height:1.5em}#content{padding:20px}#sidebar{padding:1.5em;overflow:hidden}#sidebar > *:last-child{margin-bottom:2cm}.http-server-breadcrumbs{font-size:130%;margin:0 0 15px 0}#footer{font-size:.75em;padding:5px 30px;border-top:1px solid #ddd;text-align:right}#footer p{margin:0 0 0 1em;display:inline-block}#footer p:last-child{margin-right:30px}h1,h2,h3,h4,h5{font-weight:300}h1{font-size:2.5em;line-height:1.1em}h2{font-size:1.75em;margin:2em 0 .50em 0}h3{font-size:1.4em;margin:1.6em 0 .7em 0}h4{margin:0;font-size:105%}h1:target,h2:target,h3:target,h4:target,h5:target,h6:target{background:var(--highlight-color);padding:.2em 0}a{color:#058;text-decoration:none;transition:color .2s ease-in-out}a:visited{color:#503}a:hover{color:#b62}.title code{font-weight:bold}h2[id^="header-"]{margin-top:2em}.ident{color:#900;font-weight:bold}pre code{font-size:.8em;line-height:1.4em;padding:1em;display:block}code{background:#f3f3f3;font-family:"DejaVu Sans Mono",monospace;padding:1px 4px;overflow-wrap:break-word}h1 code{background:transparent}pre{border-top:1px solid #ccc;border-bottom:1px solid #ccc;margin:1em 0}#http-server-module-list{display:flex;flex-flow:column}#http-server-module-list div{display:flex}#http-server-module-list dt{min-width:10%}#http-server-module-list p{margin-top:0}.toc ul,#index{list-style-type:none;margin:0;padding:0}#index code{background:transparent}#index h3{border-bottom:1px solid #ddd}#index ul{padding:0}#index h4{margin-top:.6em;font-weight:bold}@media (min-width:200ex){#index .two-column{column-count:2}}@media (min-width:300ex){#index .two-column{column-count:3}}dl{margin-bottom:2em}dl dl:last-child{margin-bottom:4em}dd{margin:0 0 1em 3em}#header-classes + dl > dd{margin-bottom:3em}dd dd{margin-left:2em}dd p{margin:10px 0}.name{background:#eee;font-size:.85em;padding:5px 10px;display:inline-block;min-width:40%}.name:hover{background:#e0e0e0}dt:target .name{background:var(--highlight-color)}.name > span:first-child{white-space:nowrap}.name.class > span:nth-child(2){margin-left:.4em}.inherited{color:#999;border-left:5px solid #eee;padding-left:1em}.inheritance em{font-style:normal;font-weight:bold}.desc h2{font-weight:400;font-size:1.25em}.desc h3{font-size:1em}.desc dt code{background:inherit}.source > summary,.git-link-div{color:#666;text-align:right;font-weight:400;font-size:.8em;text-transform:uppercase}.source summary > *{white-space:nowrap;cursor:pointer}.git-link{color:inherit;margin-left:1em}.source pre{max-height:500px;overflow:auto;margin:0}.source pre code{font-size:12px;overflow:visible;min-width:max-content}.hlist{list-style:none}.hlist li{display:inline}.hlist li:after{content:',\2002'}.hlist li:last-child:after{content:none}.hlist .hlist{display:inline;padding-left:1em}img{max-width:100%}td{padding:0 .5em}.admonition{padding:.1em 1em;margin:1em 0}.admonition-title{font-weight:bold}.admonition.note,.admonition.info,.admonition.important{background:#aef}.admonition.todo,.admonition.versionadded,.admonition.tip,.admonition.hint{background:#dfd}.admonition.warning,.admonition.versionchanged,.admonition.deprecated{background:#fd4}.admonition.error,.admonition.danger,.admonition.caution{background:lightpink}</style>
+<style media="screen and (min-width: 700px)">@media screen and (min-width:700px){#sidebar{width:30%;height:100vh;overflow:auto;position:sticky;top:0}#content{width:70%;max-width:100ch;padding:3em 4em;border-left:1px solid #ddd}pre code{font-size:1em}.name{font-size:1em}main{display:flex;flex-direction:row-reverse;justify-content:flex-end}.toc ul ul,#index ul ul{padding-left:1em}.toc > ul > li{margin-top:.5em}}</style>
+<style media="print">@media print{#sidebar h1{page-break-before:always}.source{display:none}}@media print{*{background:transparent !important;color:#000 !important;box-shadow:none !important;text-shadow:none !important}a[href]:after{content:" (" attr(href) ")";font-size:90%}a[href][title]:after{content:none}abbr[title]:after{content:" (" attr(title) ")"}.ir a:after,a[href^="javascript:"]:after,a[href^="#"]:after{content:""}pre,blockquote{border:1px solid #999;page-break-inside:avoid}thead{display:table-header-group}tr,img{page-break-inside:avoid}img{max-width:100% !important}@page{margin:0.5cm}p,h2,h3{orphans:3;widows:3}h1,h2,h3,h4,h5,h6{page-break-after:avoid}}</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" integrity="sha512-D9gUyxqja7hBtkWpPWGt9wfbfaMGVt9gnyCvYa+jojwwPHLCzUm5i8rpk7vD7wNee9bA35eYIjobYPaQuKS1MQ==" crossorigin></script>
+<script>window.addEventListener('DOMContentLoaded', () => {
+hljs.configure({languages: ['bash', 'css', 'diff', 'graphql', 'ini', 'javascript', 'json', 'plaintext', 'python', 'python-repl', 'rust', 'shell', 'sql', 'typescript', 'xml', 'yaml']});
+hljs.highlightAll();
+/* Collapse source docstrings */
+setTimeout(() => {
+[...document.querySelectorAll('.hljs.language-python > .hljs-string')]
+.filter(el => el.innerHTML.length > 200 && ['"""', "'''"].includes(el.innerHTML.substring(0, 3)))
+.forEach(el => {
+let d = document.createElement('details');
+d.classList.add('hljs-string');
+d.innerHTML = '<summary>"""</summary>' + el.innerHTML.substring(3);
+el.replaceWith(d);
+});
+}, 100);
+})</script>
+</head>
+<body>
+<main>
+<article id="content">
+<header>
+<h1 class="title">Module <code>python.test.monsterencounter.gui.test_MonsterPanel</code></h1>
+</header>
+<section id="section-intro">
+<p>Testing MonsterPanel.</p>
+<p>Various tests for the panel.</p>
+<p>Author: Sean Schulze
+Version: 0.1</p>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+<h2 class="section-title" id="header-classes">Classes</h2>
+<dl>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel"><code class="flex name class">
+<span>class <span class="ident">TestMonsterPanel</span></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class TestMonsterPanel:
+    &#34;&#34;&#34;Test Class for MonsterPanel.&#34;&#34;&#34;
+
+    def test_default_constructor(self) -&gt; None:
+        &#34;&#34;&#34;Test the default constructor.&#34;&#34;&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow())
+        assert isinstance(panel._monster, Monster)
+
+    def test_existing_monster(self) -&gt; None:
+        &#34;&#34;&#34;Tests constructor with existing monster.&#34;&#34;&#34;
+        monster: Monster = Monster()
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster is monster
+
+    def test_bad_action_command(self) -&gt; None:
+        &#34;&#34;&#34;Testing bad actions.&#34;&#34;&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow())
+        try:
+            panel.action_performed(&#34;bad&#34;)
+        except Exception:
+            pytest.fail(&#34;Unexpected Exception&#34;)
+
+    @pytest.mark.parametrize(&#34;difficulty&#34;, [Difficulty.MINION, Difficulty.NORMAL, Difficulty.BOSS])
+    def test_difficulty_combo_box(self, difficulty: Difficulty) -&gt; None:
+        &#34;&#34;&#34;Tests Difficulty Combo Box.&#34;&#34;&#34;
+        monster: Monster = Monster()
+        monster.save_original_stats()
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        panel._difficulty.set(str(difficulty))
+        panel.action_performed(&#34;save&#34;)
+        monster.save_original_stats()
+        assert monster.difficulty is difficulty
+
+    @pytest.mark.parametrize(&#34;difficulty&#34;, [Difficulty.MINION, Difficulty.NORMAL, Difficulty.BOSS])
+    def test_difficulty_combo_box_sets_correctly(self, difficulty: Difficulty) -&gt; None:
+        &#34;&#34;&#34;Tests Difficulty Combo Box.&#34;&#34;&#34;
+        monster: Monster = Monster()
+        monster.save_original_stats()
+        monster.difficulty = difficulty
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._difficulty.get() == str(difficulty)
+
+    def test_cancel_button(self) -&gt; None:
+        &#34;&#34;&#34;Tests the cancel button.&#34;&#34;&#34;
+        monster: Monster = Monster()
+        monster.difficulty = Difficulty.NORMAL
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        panel._difficulty.set(str(Difficulty.BOSS))
+        panel.action_performed(&#34;cancel&#34;)
+        assert monster.difficulty == Difficulty.NORMAL
+
+    def test_save_button(self) -&gt; None:
+        &#34;&#34;&#34;Tests the save button.&#34;&#34;&#34;
+        monster: Monster = Monster()
+        monster.save_original_stats()
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        panel._difficulty.set(str(Difficulty.BOSS))
+        panel.action_performed(&#34;save&#34;)
+        assert monster.difficulty == Difficulty.BOSS
+
+    def test_current_hp_entry_save(self) -&gt; None:
+        &#34;&#34;&#34;Tests if current hp shows.&#34;&#34;&#34;
+        monster: Monster = Monster()
+        monster.total_hit_points = 100
+        monster.current_hit_points = 50
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster, buttons=False)
+        panel._current_hp.set(&#34;25&#34;)
+        panel.action_performed(&#34;save&#34;)
+        assert monster.current_hit_points == 25
+
+    def test_current_hp_entry_not_save(self) -&gt; None:
+        &#34;&#34;&#34;Tests if current hp shows.&#34;&#34;&#34;
+        monster: Monster = Monster()
+        monster.total_hit_points = 100
+        monster.current_hit_points = 50
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster, buttons=False)
+        panel._current_hp.set(&#34;25&#34;)
+        assert monster.current_hit_points == 50
+
+    # https://www.geeksforgeeks.org/python/how-to-get-the-tkinter-label-text/
+    @pytest.mark.parametrize(&#34;sides&#34;, (20, 12, 10, 8, 6, 4))
+    def test_dice_rolling(self, sides: int) -&gt; None:
+        &#34;&#34;&#34;Testing each dice rolls correctly.&#34;&#34;&#34;
+        monster = Monster()
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        panel.rolling_dice(sides)
+        result = int(panel._dice_result.cget(&#34;text&#34;).split(&#34;: &#34;)[1])
+        assert 1 &lt;= result &lt;= sides
+
+    def test_dice_starting_str(self) -&gt; None:
+        &#34;&#34;&#34;Start of the page, no dice selected.&#34;&#34;&#34;
+        monster = Monster()
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._dice_result.cget(&#34;text&#34;) == &#34;Rolled: &#34;
+
+    def test_strength_and_mod(self) -&gt; None:
+        &#34;&#34;&#34;Tests strength core stat and mod.&#34;&#34;&#34;
+        monster = Monster()
+        monster.strength = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.strength == 15
+        assert panel._monster.strength_mod() == 2
+
+    def test_dexterity_and_mod(self) -&gt; None:
+        &#34;&#34;&#34;Tests dexterity core stat and mod.&#34;&#34;&#34;
+        monster = Monster()
+        monster.dexterity = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.dexterity == 15
+        assert panel._monster.dexterity_mod() == 2
+
+    def test_constitution_and_mod(self) -&gt; None:
+        &#34;&#34;&#34;Tests constitution core stat and mod.&#34;&#34;&#34;
+        monster = Monster()
+        monster.constitution = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.constitution == 15
+        assert panel._monster.constitution_mod() == 2
+
+    def test_intelligence_and_mod(self) -&gt; None:
+        &#34;&#34;&#34;Tests intelligence core stat and mod.&#34;&#34;&#34;
+        monster = Monster()
+        monster.intelligence = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.intelligence == 15
+        assert panel._monster.intelligence_mod() == 2
+
+    def test_wisdom_and_mod(self) -&gt; None:
+        &#34;&#34;&#34;Tests wisdom core stat and mod.&#34;&#34;&#34;
+        monster = Monster()
+        monster.wisdom = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.wisdom == 15
+        assert panel._monster.wisdom_mod() == 2
+
+    def test_charisma_and_mod(self) -&gt; None:
+        &#34;&#34;&#34;Tests charisma core stat and mod.&#34;&#34;&#34;
+        monster = Monster()
+        monster.charisma = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.charisma == 15
+        assert panel._monster.charisma_mod() == 2
+
+    def test_armor_class(self) -&gt; None:
+        &#34;&#34;&#34;Tests armor class.&#34;&#34;&#34;
+        monster = Monster()
+        monster.armor_class = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.armor_class == 15
+
+    def test_total_hit_points(self) -&gt; None:
+        &#34;&#34;&#34;Tests total hit points.&#34;&#34;&#34;
+        monster = Monster()
+        monster.total_hit_points = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.total_hit_points == 15
+
+    def test_current_hit_points(self) -&gt; None:
+        &#34;&#34;&#34;Tests current hit points.&#34;&#34;&#34;
+        monster = Monster()
+        monster.total_hit_points = 15
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.current_hit_points == 15
+
+    def test_speed(self) -&gt; None:
+        &#34;&#34;&#34;Tests speed.&#34;&#34;&#34;
+        monster = Monster()
+        monster.speed = 30
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.speed == 30
+
+    def test_name(self) -&gt; None:
+        &#34;&#34;&#34;Tests name.&#34;&#34;&#34;
+        monster = Monster()
+        monster.name = &#34;Draco&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.name == &#34;Draco&#34;
+
+    def test_meta(self) -&gt; None:
+        &#34;&#34;&#34;Tests meta.&#34;&#34;&#34;
+        monster = Monster()
+        monster.meta = &#34;Draco&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.meta == &#34;Draco&#34;
+
+    def test_challenge(self) -&gt; None:
+        &#34;&#34;&#34;Tests challenge.&#34;&#34;&#34;
+        monster = Monster()
+        monster.challenge = &#34;10&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.challenge == &#34;10&#34;
+
+    def test_adjusted_cr(self) -&gt; None:
+        &#34;&#34;&#34;Tests adjusted cr.&#34;&#34;&#34;
+        monster = Monster()
+        monster.cr = 10
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.cr == 10
+
+    def test_saving_throws(self) -&gt; None:
+        &#34;&#34;&#34;Tests saving throws.&#34;&#34;&#34;
+        monster = Monster()
+        monster.saving_throws = &#34;10&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.saving_throws == &#34;10&#34;
+
+    def test_skills(self) -&gt; None:
+        &#34;&#34;&#34;Tests skills.&#34;&#34;&#34;
+        monster = Monster()
+        monster.skills = &#34;10&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.skills == &#34;10&#34;
+
+    def test_senses(self) -&gt; None:
+        &#34;&#34;&#34;Tests senses.&#34;&#34;&#34;
+        monster = Monster()
+        monster.senses = &#34;10&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.senses == &#34;10&#34;
+
+    def test_languages(self) -&gt; None:
+        &#34;&#34;&#34;Tests languages.&#34;&#34;&#34;
+        monster = Monster()
+        monster.languages = &#34;10&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.languages == &#34;10&#34;
+
+    def test_damage_vulnerabilities(self) -&gt; None:
+        &#34;&#34;&#34;Tests damage vulnerabilities.&#34;&#34;&#34;
+        monster = Monster()
+        monster.damage_vulnerabilities = &#34;Fire&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.damage_vulnerabilities == &#34;Fire&#34;
+
+    def test_damage_resistances(self) -&gt; None:
+        &#34;&#34;&#34;Tests damage resistances.&#34;&#34;&#34;
+        monster = Monster()
+        monster.damage_resistances = &#34;Fire&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.damage_resistances == &#34;Fire&#34;
+
+    def test_damage_immunities(self) -&gt; None:
+        &#34;&#34;&#34;Tests damage immunities.&#34;&#34;&#34;
+        monster = Monster()
+        monster.damage_immunities = &#34;Fire&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.damage_immunities == &#34;Fire&#34;
+
+    def test_condition_immunities(self) -&gt; None:
+        &#34;&#34;&#34;Tests condition immunities.&#34;&#34;&#34;
+        monster = Monster()
+        monster.condition_immunities = &#34;Sleep&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.condition_immunities == &#34;Sleep&#34;
+
+    def test_traits(self) -&gt; None:
+        &#34;&#34;&#34;Tests traits.&#34;&#34;&#34;
+        monster = Monster()
+        monster.traits = &#34;Trait&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.traits == &#34;Trait&#34;
+
+    def test_actions(self) -&gt; None:
+        &#34;&#34;&#34;Tests actions.&#34;&#34;&#34;
+        monster = Monster()
+        monster.actions = &#34;Actions&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.actions == &#34;Actions&#34;
+
+    def test_legendary_actions(self) -&gt; None:
+        &#34;&#34;&#34;Tests legendary actions.&#34;&#34;&#34;
+        monster = Monster()
+        monster.legendary_actions = &#34;Legendary Actions&#34;
+        panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+        assert panel._monster.legendary_actions == &#34;Legendary Actions&#34;</code></pre>
+</details>
+<div class="desc"><p>Test Class for MonsterPanel.</p></div>
+<h3>Methods</h3>
+<dl>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_actions"><code class="name flex">
+<span>def <span class="ident">test_actions</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_actions(self) -&gt; None:
+    &#34;&#34;&#34;Tests actions.&#34;&#34;&#34;
+    monster = Monster()
+    monster.actions = &#34;Actions&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.actions == &#34;Actions&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests actions.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_adjusted_cr"><code class="name flex">
+<span>def <span class="ident">test_adjusted_cr</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_adjusted_cr(self) -&gt; None:
+    &#34;&#34;&#34;Tests adjusted cr.&#34;&#34;&#34;
+    monster = Monster()
+    monster.cr = 10
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.cr == 10</code></pre>
+</details>
+<div class="desc"><p>Tests adjusted cr.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_armor_class"><code class="name flex">
+<span>def <span class="ident">test_armor_class</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_armor_class(self) -&gt; None:
+    &#34;&#34;&#34;Tests armor class.&#34;&#34;&#34;
+    monster = Monster()
+    monster.armor_class = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.armor_class == 15</code></pre>
+</details>
+<div class="desc"><p>Tests armor class.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_bad_action_command"><code class="name flex">
+<span>def <span class="ident">test_bad_action_command</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_bad_action_command(self) -&gt; None:
+    &#34;&#34;&#34;Testing bad actions.&#34;&#34;&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow())
+    try:
+        panel.action_performed(&#34;bad&#34;)
+    except Exception:
+        pytest.fail(&#34;Unexpected Exception&#34;)</code></pre>
+</details>
+<div class="desc"><p>Testing bad actions.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_cancel_button"><code class="name flex">
+<span>def <span class="ident">test_cancel_button</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_cancel_button(self) -&gt; None:
+    &#34;&#34;&#34;Tests the cancel button.&#34;&#34;&#34;
+    monster: Monster = Monster()
+    monster.difficulty = Difficulty.NORMAL
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    panel._difficulty.set(str(Difficulty.BOSS))
+    panel.action_performed(&#34;cancel&#34;)
+    assert monster.difficulty == Difficulty.NORMAL</code></pre>
+</details>
+<div class="desc"><p>Tests the cancel button.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_challenge"><code class="name flex">
+<span>def <span class="ident">test_challenge</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_challenge(self) -&gt; None:
+    &#34;&#34;&#34;Tests challenge.&#34;&#34;&#34;
+    monster = Monster()
+    monster.challenge = &#34;10&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.challenge == &#34;10&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests challenge.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_charisma_and_mod"><code class="name flex">
+<span>def <span class="ident">test_charisma_and_mod</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_charisma_and_mod(self) -&gt; None:
+    &#34;&#34;&#34;Tests charisma core stat and mod.&#34;&#34;&#34;
+    monster = Monster()
+    monster.charisma = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.charisma == 15
+    assert panel._monster.charisma_mod() == 2</code></pre>
+</details>
+<div class="desc"><p>Tests charisma core stat and mod.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_condition_immunities"><code class="name flex">
+<span>def <span class="ident">test_condition_immunities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_condition_immunities(self) -&gt; None:
+    &#34;&#34;&#34;Tests condition immunities.&#34;&#34;&#34;
+    monster = Monster()
+    monster.condition_immunities = &#34;Sleep&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.condition_immunities == &#34;Sleep&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests condition immunities.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_constitution_and_mod"><code class="name flex">
+<span>def <span class="ident">test_constitution_and_mod</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_constitution_and_mod(self) -&gt; None:
+    &#34;&#34;&#34;Tests constitution core stat and mod.&#34;&#34;&#34;
+    monster = Monster()
+    monster.constitution = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.constitution == 15
+    assert panel._monster.constitution_mod() == 2</code></pre>
+</details>
+<div class="desc"><p>Tests constitution core stat and mod.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hit_points"><code class="name flex">
+<span>def <span class="ident">test_current_hit_points</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hit_points(self) -&gt; None:
+    &#34;&#34;&#34;Tests current hit points.&#34;&#34;&#34;
+    monster = Monster()
+    monster.total_hit_points = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.current_hit_points == 15</code></pre>
+</details>
+<div class="desc"><p>Tests current hit points.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hp_entry_not_save"><code class="name flex">
+<span>def <span class="ident">test_current_hp_entry_not_save</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hp_entry_not_save(self) -&gt; None:
+    &#34;&#34;&#34;Tests if current hp shows.&#34;&#34;&#34;
+    monster: Monster = Monster()
+    monster.total_hit_points = 100
+    monster.current_hit_points = 50
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster, buttons=False)
+    panel._current_hp.set(&#34;25&#34;)
+    assert monster.current_hit_points == 50</code></pre>
+</details>
+<div class="desc"><p>Tests if current hp shows.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hp_entry_save"><code class="name flex">
+<span>def <span class="ident">test_current_hp_entry_save</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_current_hp_entry_save(self) -&gt; None:
+    &#34;&#34;&#34;Tests if current hp shows.&#34;&#34;&#34;
+    monster: Monster = Monster()
+    monster.total_hit_points = 100
+    monster.current_hit_points = 50
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster, buttons=False)
+    panel._current_hp.set(&#34;25&#34;)
+    panel.action_performed(&#34;save&#34;)
+    assert monster.current_hit_points == 25</code></pre>
+</details>
+<div class="desc"><p>Tests if current hp shows.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_immunities"><code class="name flex">
+<span>def <span class="ident">test_damage_immunities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_damage_immunities(self) -&gt; None:
+    &#34;&#34;&#34;Tests damage immunities.&#34;&#34;&#34;
+    monster = Monster()
+    monster.damage_immunities = &#34;Fire&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.damage_immunities == &#34;Fire&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests damage immunities.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_resistances"><code class="name flex">
+<span>def <span class="ident">test_damage_resistances</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_damage_resistances(self) -&gt; None:
+    &#34;&#34;&#34;Tests damage resistances.&#34;&#34;&#34;
+    monster = Monster()
+    monster.damage_resistances = &#34;Fire&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.damage_resistances == &#34;Fire&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests damage resistances.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_vulnerabilities"><code class="name flex">
+<span>def <span class="ident">test_damage_vulnerabilities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_damage_vulnerabilities(self) -&gt; None:
+    &#34;&#34;&#34;Tests damage vulnerabilities.&#34;&#34;&#34;
+    monster = Monster()
+    monster.damage_vulnerabilities = &#34;Fire&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.damage_vulnerabilities == &#34;Fire&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests damage vulnerabilities.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_default_constructor"><code class="name flex">
+<span>def <span class="ident">test_default_constructor</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_default_constructor(self) -&gt; None:
+    &#34;&#34;&#34;Test the default constructor.&#34;&#34;&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow())
+    assert isinstance(panel._monster, Monster)</code></pre>
+</details>
+<div class="desc"><p>Test the default constructor.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dexterity_and_mod"><code class="name flex">
+<span>def <span class="ident">test_dexterity_and_mod</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_dexterity_and_mod(self) -&gt; None:
+    &#34;&#34;&#34;Tests dexterity core stat and mod.&#34;&#34;&#34;
+    monster = Monster()
+    monster.dexterity = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.dexterity == 15
+    assert panel._monster.dexterity_mod() == 2</code></pre>
+</details>
+<div class="desc"><p>Tests dexterity core stat and mod.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dice_rolling"><code class="name flex">
+<span>def <span class="ident">test_dice_rolling</span></span>(<span>self, sides: int) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;sides&#34;, (20, 12, 10, 8, 6, 4))
+def test_dice_rolling(self, sides: int) -&gt; None:
+    &#34;&#34;&#34;Testing each dice rolls correctly.&#34;&#34;&#34;
+    monster = Monster()
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    panel.rolling_dice(sides)
+    result = int(panel._dice_result.cget(&#34;text&#34;).split(&#34;: &#34;)[1])
+    assert 1 &lt;= result &lt;= sides</code></pre>
+</details>
+<div class="desc"><p>Testing each dice rolls correctly.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dice_starting_str"><code class="name flex">
+<span>def <span class="ident">test_dice_starting_str</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_dice_starting_str(self) -&gt; None:
+    &#34;&#34;&#34;Start of the page, no dice selected.&#34;&#34;&#34;
+    monster = Monster()
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._dice_result.cget(&#34;text&#34;) == &#34;Rolled: &#34;</code></pre>
+</details>
+<div class="desc"><p>Start of the page, no dice selected.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_difficulty_combo_box"><code class="name flex">
+<span>def <span class="ident">test_difficulty_combo_box</span></span>(<span>self,<br>difficulty: MonsterEncounter.monsterencounter.data.enum.Difficulty.Difficulty) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;difficulty&#34;, [Difficulty.MINION, Difficulty.NORMAL, Difficulty.BOSS])
+def test_difficulty_combo_box(self, difficulty: Difficulty) -&gt; None:
+    &#34;&#34;&#34;Tests Difficulty Combo Box.&#34;&#34;&#34;
+    monster: Monster = Monster()
+    monster.save_original_stats()
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    panel._difficulty.set(str(difficulty))
+    panel.action_performed(&#34;save&#34;)
+    monster.save_original_stats()
+    assert monster.difficulty is difficulty</code></pre>
+</details>
+<div class="desc"><p>Tests Difficulty Combo Box.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_difficulty_combo_box_sets_correctly"><code class="name flex">
+<span>def <span class="ident">test_difficulty_combo_box_sets_correctly</span></span>(<span>self,<br>difficulty: MonsterEncounter.monsterencounter.data.enum.Difficulty.Difficulty) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@pytest.mark.parametrize(&#34;difficulty&#34;, [Difficulty.MINION, Difficulty.NORMAL, Difficulty.BOSS])
+def test_difficulty_combo_box_sets_correctly(self, difficulty: Difficulty) -&gt; None:
+    &#34;&#34;&#34;Tests Difficulty Combo Box.&#34;&#34;&#34;
+    monster: Monster = Monster()
+    monster.save_original_stats()
+    monster.difficulty = difficulty
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._difficulty.get() == str(difficulty)</code></pre>
+</details>
+<div class="desc"><p>Tests Difficulty Combo Box.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_existing_monster"><code class="name flex">
+<span>def <span class="ident">test_existing_monster</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_existing_monster(self) -&gt; None:
+    &#34;&#34;&#34;Tests constructor with existing monster.&#34;&#34;&#34;
+    monster: Monster = Monster()
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster is monster</code></pre>
+</details>
+<div class="desc"><p>Tests constructor with existing monster.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_intelligence_and_mod"><code class="name flex">
+<span>def <span class="ident">test_intelligence_and_mod</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_intelligence_and_mod(self) -&gt; None:
+    &#34;&#34;&#34;Tests intelligence core stat and mod.&#34;&#34;&#34;
+    monster = Monster()
+    monster.intelligence = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.intelligence == 15
+    assert panel._monster.intelligence_mod() == 2</code></pre>
+</details>
+<div class="desc"><p>Tests intelligence core stat and mod.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_languages"><code class="name flex">
+<span>def <span class="ident">test_languages</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_languages(self) -&gt; None:
+    &#34;&#34;&#34;Tests languages.&#34;&#34;&#34;
+    monster = Monster()
+    monster.languages = &#34;10&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.languages == &#34;10&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests languages.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_legendary_actions"><code class="name flex">
+<span>def <span class="ident">test_legendary_actions</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_legendary_actions(self) -&gt; None:
+    &#34;&#34;&#34;Tests legendary actions.&#34;&#34;&#34;
+    monster = Monster()
+    monster.legendary_actions = &#34;Legendary Actions&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.legendary_actions == &#34;Legendary Actions&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests legendary actions.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_meta"><code class="name flex">
+<span>def <span class="ident">test_meta</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_meta(self) -&gt; None:
+    &#34;&#34;&#34;Tests meta.&#34;&#34;&#34;
+    monster = Monster()
+    monster.meta = &#34;Draco&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.meta == &#34;Draco&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests meta.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_name"><code class="name flex">
+<span>def <span class="ident">test_name</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_name(self) -&gt; None:
+    &#34;&#34;&#34;Tests name.&#34;&#34;&#34;
+    monster = Monster()
+    monster.name = &#34;Draco&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.name == &#34;Draco&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests name.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_save_button"><code class="name flex">
+<span>def <span class="ident">test_save_button</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_save_button(self) -&gt; None:
+    &#34;&#34;&#34;Tests the save button.&#34;&#34;&#34;
+    monster: Monster = Monster()
+    monster.save_original_stats()
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    panel._difficulty.set(str(Difficulty.BOSS))
+    panel.action_performed(&#34;save&#34;)
+    assert monster.difficulty == Difficulty.BOSS</code></pre>
+</details>
+<div class="desc"><p>Tests the save button.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_saving_throws"><code class="name flex">
+<span>def <span class="ident">test_saving_throws</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_saving_throws(self) -&gt; None:
+    &#34;&#34;&#34;Tests saving throws.&#34;&#34;&#34;
+    monster = Monster()
+    monster.saving_throws = &#34;10&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.saving_throws == &#34;10&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests saving throws.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_senses"><code class="name flex">
+<span>def <span class="ident">test_senses</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_senses(self) -&gt; None:
+    &#34;&#34;&#34;Tests senses.&#34;&#34;&#34;
+    monster = Monster()
+    monster.senses = &#34;10&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.senses == &#34;10&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests senses.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_skills"><code class="name flex">
+<span>def <span class="ident">test_skills</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_skills(self) -&gt; None:
+    &#34;&#34;&#34;Tests skills.&#34;&#34;&#34;
+    monster = Monster()
+    monster.skills = &#34;10&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.skills == &#34;10&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests skills.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_speed"><code class="name flex">
+<span>def <span class="ident">test_speed</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_speed(self) -&gt; None:
+    &#34;&#34;&#34;Tests speed.&#34;&#34;&#34;
+    monster = Monster()
+    monster.speed = 30
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.speed == 30</code></pre>
+</details>
+<div class="desc"><p>Tests speed.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_strength_and_mod"><code class="name flex">
+<span>def <span class="ident">test_strength_and_mod</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_strength_and_mod(self) -&gt; None:
+    &#34;&#34;&#34;Tests strength core stat and mod.&#34;&#34;&#34;
+    monster = Monster()
+    monster.strength = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.strength == 15
+    assert panel._monster.strength_mod() == 2</code></pre>
+</details>
+<div class="desc"><p>Tests strength core stat and mod.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_total_hit_points"><code class="name flex">
+<span>def <span class="ident">test_total_hit_points</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_total_hit_points(self) -&gt; None:
+    &#34;&#34;&#34;Tests total hit points.&#34;&#34;&#34;
+    monster = Monster()
+    monster.total_hit_points = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.total_hit_points == 15</code></pre>
+</details>
+<div class="desc"><p>Tests total hit points.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_traits"><code class="name flex">
+<span>def <span class="ident">test_traits</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_traits(self) -&gt; None:
+    &#34;&#34;&#34;Tests traits.&#34;&#34;&#34;
+    monster = Monster()
+    monster.traits = &#34;Trait&#34;
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.traits == &#34;Trait&#34;</code></pre>
+</details>
+<div class="desc"><p>Tests traits.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_wisdom_and_mod"><code class="name flex">
+<span>def <span class="ident">test_wisdom_and_mod</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_wisdom_and_mod(self) -&gt; None:
+    &#34;&#34;&#34;Tests wisdom core stat and mod.&#34;&#34;&#34;
+    monster = Monster()
+    monster.wisdom = 15
+    panel: MonsterPanel = MonsterPanel(PrimaryWindow(), monster)
+    assert panel._monster.wisdom == 15
+    assert panel._monster.wisdom_mod() == 2</code></pre>
+</details>
+<div class="desc"><p>Tests wisdom core stat and mod.</p></div>
+</dd>
+</dl>
+</dd>
+</dl>
+</section>
+</article>
+<nav id="sidebar">
+<div class="toc">
+<ul></ul>
+</div>
+<ul id="index">
+<li><h3>Super-module</h3>
+<ul>
+<li><code><a title="python.test.monsterencounter.gui" href="index.html">python.test.monsterencounter.gui</a></code></li>
+</ul>
+</li>
+<li><h3><a href="#header-classes">Classes</a></h3>
+<ul>
+<li>
+<h4><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel">TestMonsterPanel</a></code></h4>
+<ul class="">
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_actions" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_actions">test_actions</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_adjusted_cr" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_adjusted_cr">test_adjusted_cr</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_armor_class" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_armor_class">test_armor_class</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_bad_action_command" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_bad_action_command">test_bad_action_command</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_cancel_button" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_cancel_button">test_cancel_button</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_challenge" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_challenge">test_challenge</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_charisma_and_mod" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_charisma_and_mod">test_charisma_and_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_condition_immunities" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_condition_immunities">test_condition_immunities</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_constitution_and_mod" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_constitution_and_mod">test_constitution_and_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hit_points" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hit_points">test_current_hit_points</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hp_entry_not_save" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hp_entry_not_save">test_current_hp_entry_not_save</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hp_entry_save" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_current_hp_entry_save">test_current_hp_entry_save</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_immunities" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_immunities">test_damage_immunities</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_resistances" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_resistances">test_damage_resistances</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_vulnerabilities" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_damage_vulnerabilities">test_damage_vulnerabilities</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_default_constructor" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_default_constructor">test_default_constructor</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dexterity_and_mod" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dexterity_and_mod">test_dexterity_and_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dice_rolling" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dice_rolling">test_dice_rolling</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dice_starting_str" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_dice_starting_str">test_dice_starting_str</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_difficulty_combo_box" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_difficulty_combo_box">test_difficulty_combo_box</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_difficulty_combo_box_sets_correctly" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_difficulty_combo_box_sets_correctly">test_difficulty_combo_box_sets_correctly</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_existing_monster" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_existing_monster">test_existing_monster</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_intelligence_and_mod" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_intelligence_and_mod">test_intelligence_and_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_languages" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_languages">test_languages</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_legendary_actions" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_legendary_actions">test_legendary_actions</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_meta" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_meta">test_meta</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_name" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_name">test_name</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_save_button" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_save_button">test_save_button</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_saving_throws" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_saving_throws">test_saving_throws</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_senses" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_senses">test_senses</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_skills" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_skills">test_skills</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_speed" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_speed">test_speed</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_strength_and_mod" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_strength_and_mod">test_strength_and_mod</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_total_hit_points" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_total_hit_points">test_total_hit_points</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_traits" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_traits">test_traits</a></code></li>
+<li><code><a title="python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_wisdom_and_mod" href="#python.test.monsterencounter.gui.test_MonsterPanel.TestMonsterPanel.test_wisdom_and_mod">test_wisdom_and_mod</a></code></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</main>
+<footer id="footer">
+<p>Generated by <a href="https://pdoc3.github.io/pdoc" title="pdoc: Python API documentation generator"><cite>pdoc</cite> 0.11.6</a>.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="generator" content="pdoc3 0.11.6">
+<title>python.test.monsterencounter.data.testMonsters.test_MonsterList API documentation</title>
+<meta name="description" content="Method for testing MonsterList package …">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/sanitize.min.css" integrity="sha512-y1dtMcuvtTMJc1yPgEqF0ZjQbhnc/bFhyvIyVNb9Zk5mIGtqVaAB1Ttl28su8AvFMOY0EwRbAe+HCLqj6W7/KA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/typography.min.css" integrity="sha512-Y1DYSb995BAfxobCkKepB1BqJJTPrOp3zPL74AWFugHHmmdcvO+C48WLrUOlhGMc0QG7AE3f7gmvvcrmX2fDoA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css" crossorigin>
+<style>:root{--highlight-color:#fe9}.flex{display:flex !important}body{line-height:1.5em}#content{padding:20px}#sidebar{padding:1.5em;overflow:hidden}#sidebar > *:last-child{margin-bottom:2cm}.http-server-breadcrumbs{font-size:130%;margin:0 0 15px 0}#footer{font-size:.75em;padding:5px 30px;border-top:1px solid #ddd;text-align:right}#footer p{margin:0 0 0 1em;display:inline-block}#footer p:last-child{margin-right:30px}h1,h2,h3,h4,h5{font-weight:300}h1{font-size:2.5em;line-height:1.1em}h2{font-size:1.75em;margin:2em 0 .50em 0}h3{font-size:1.4em;margin:1.6em 0 .7em 0}h4{margin:0;font-size:105%}h1:target,h2:target,h3:target,h4:target,h5:target,h6:target{background:var(--highlight-color);padding:.2em 0}a{color:#058;text-decoration:none;transition:color .2s ease-in-out}a:visited{color:#503}a:hover{color:#b62}.title code{font-weight:bold}h2[id^="header-"]{margin-top:2em}.ident{color:#900;font-weight:bold}pre code{font-size:.8em;line-height:1.4em;padding:1em;display:block}code{background:#f3f3f3;font-family:"DejaVu Sans Mono",monospace;padding:1px 4px;overflow-wrap:break-word}h1 code{background:transparent}pre{border-top:1px solid #ccc;border-bottom:1px solid #ccc;margin:1em 0}#http-server-module-list{display:flex;flex-flow:column}#http-server-module-list div{display:flex}#http-server-module-list dt{min-width:10%}#http-server-module-list p{margin-top:0}.toc ul,#index{list-style-type:none;margin:0;padding:0}#index code{background:transparent}#index h3{border-bottom:1px solid #ddd}#index ul{padding:0}#index h4{margin-top:.6em;font-weight:bold}@media (min-width:200ex){#index .two-column{column-count:2}}@media (min-width:300ex){#index .two-column{column-count:3}}dl{margin-bottom:2em}dl dl:last-child{margin-bottom:4em}dd{margin:0 0 1em 3em}#header-classes + dl > dd{margin-bottom:3em}dd dd{margin-left:2em}dd p{margin:10px 0}.name{background:#eee;font-size:.85em;padding:5px 10px;display:inline-block;min-width:40%}.name:hover{background:#e0e0e0}dt:target .name{background:var(--highlight-color)}.name > span:first-child{white-space:nowrap}.name.class > span:nth-child(2){margin-left:.4em}.inherited{color:#999;border-left:5px solid #eee;padding-left:1em}.inheritance em{font-style:normal;font-weight:bold}.desc h2{font-weight:400;font-size:1.25em}.desc h3{font-size:1em}.desc dt code{background:inherit}.source > summary,.git-link-div{color:#666;text-align:right;font-weight:400;font-size:.8em;text-transform:uppercase}.source summary > *{white-space:nowrap;cursor:pointer}.git-link{color:inherit;margin-left:1em}.source pre{max-height:500px;overflow:auto;margin:0}.source pre code{font-size:12px;overflow:visible;min-width:max-content}.hlist{list-style:none}.hlist li{display:inline}.hlist li:after{content:',\2002'}.hlist li:last-child:after{content:none}.hlist .hlist{display:inline;padding-left:1em}img{max-width:100%}td{padding:0 .5em}.admonition{padding:.1em 1em;margin:1em 0}.admonition-title{font-weight:bold}.admonition.note,.admonition.info,.admonition.important{background:#aef}.admonition.todo,.admonition.versionadded,.admonition.tip,.admonition.hint{background:#dfd}.admonition.warning,.admonition.versionchanged,.admonition.deprecated{background:#fd4}.admonition.error,.admonition.danger,.admonition.caution{background:lightpink}</style>
+<style media="screen and (min-width: 700px)">@media screen and (min-width:700px){#sidebar{width:30%;height:100vh;overflow:auto;position:sticky;top:0}#content{width:70%;max-width:100ch;padding:3em 4em;border-left:1px solid #ddd}pre code{font-size:1em}.name{font-size:1em}main{display:flex;flex-direction:row-reverse;justify-content:flex-end}.toc ul ul,#index ul ul{padding-left:1em}.toc > ul > li{margin-top:.5em}}</style>
+<style media="print">@media print{#sidebar h1{page-break-before:always}.source{display:none}}@media print{*{background:transparent !important;color:#000 !important;box-shadow:none !important;text-shadow:none !important}a[href]:after{content:" (" attr(href) ")";font-size:90%}a[href][title]:after{content:none}abbr[title]:after{content:" (" attr(title) ")"}.ir a:after,a[href^="javascript:"]:after,a[href^="#"]:after{content:""}pre,blockquote{border:1px solid #999;page-break-inside:avoid}thead{display:table-header-group}tr,img{page-break-inside:avoid}img{max-width:100% !important}@page{margin:0.5cm}p,h2,h3{orphans:3;widows:3}h1,h2,h3,h4,h5,h6{page-break-after:avoid}}</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" integrity="sha512-D9gUyxqja7hBtkWpPWGt9wfbfaMGVt9gnyCvYa+jojwwPHLCzUm5i8rpk7vD7wNee9bA35eYIjobYPaQuKS1MQ==" crossorigin></script>
+<script>window.addEventListener('DOMContentLoaded', () => {
+hljs.configure({languages: ['bash', 'css', 'diff', 'graphql', 'ini', 'javascript', 'json', 'plaintext', 'python', 'python-repl', 'rust', 'shell', 'sql', 'typescript', 'xml', 'yaml']});
+hljs.highlightAll();
+/* Collapse source docstrings */
+setTimeout(() => {
+[...document.querySelectorAll('.hljs.language-python > .hljs-string')]
+.filter(el => el.innerHTML.length > 200 && ['"""', "'''"].includes(el.innerHTML.substring(0, 3)))
+.forEach(el => {
+let d = document.createElement('details');
+d.classList.add('hljs-string');
+d.innerHTML = '<summary>"""</summary>' + el.innerHTML.substring(3);
+el.replaceWith(d);
+});
+}, 100);
+})</script>
+</head>
+<body>
+<main>
+<article id="content">
+<header>
+<h1 class="title">Module <code>python.test.monsterencounter.data.testMonsters.test_MonsterList</code></h1>
+</header>
+<section id="section-intro">
+<p>Method for testing MonsterList package.</p>
+<p>Usage: Contains unit tests for MonsterList.</p>
+<p>Author: Sean Schulze
+Version: 0.1</p>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+<h2 class="section-title" id="header-classes">Classes</h2>
+<dl>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList"><code class="flex name class">
+<span>class <span class="ident">TestMonsterList</span></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class TestMonsterList:
+    &#34;&#34;&#34;Class for unit tests of MonsterList.&#34;&#34;&#34;
+
+    def sample(self) -&gt; List[Dict]:
+        &#34;&#34;&#34;Returns sample monster data.&#34;&#34;&#34;
+        return [
+            {
+                &#34;name&#34;: &#34;Aboleth&#34;,
+                &#34;meta&#34;: &#34;Large aberration, lawful evil&#34;,
+                &#34;Armor Class&#34;: &#34;17 (Natural Armor)&#34;,
+                &#34;Hit Points&#34;: &#34;135 (18d10 + 36)&#34;,
+                &#34;Speed&#34;: &#34;10 ft.&#34;,
+                &#34;STR&#34;: &#34;21&#34;,
+                &#34;DEX&#34;: &#34;9&#34;,
+                &#34;CON&#34;: &#34;15&#34;,
+                &#34;INT&#34;: &#34;18&#34;,
+                &#34;WIS&#34;: &#34;15&#34;,
+                &#34;CHA&#34;: &#34;18&#34;,
+                &#34;Saving Throws&#34;: &#34;CON +6, INT +8, WIS +6&#34;,
+                &#34;Skills&#34;: &#34;History +12, Perception +10&#34;,
+                &#34;Senses&#34;: &#34;Darkvision 120 ft.&#34;,
+                &#34;Languages&#34;: &#34;Deep Speech, Telepathy 120 ft.&#34;,
+                &#34;Challenge&#34;: &#34;10 (5,900 XP)&#34;,
+                &#34;Traits&#34;: &#34;Amphibious&#34;,
+                &#34;Actions&#34;: &#34;Tentacle&#34;,
+                &#34;Legendary Actions&#34;: &#34;Detect&#34;
+            },
+            {
+                &#34;name&#34;: &#34;Acolyte&#34;,
+                &#34;meta&#34;: &#34;Medium humanoid, any&#34;,
+                &#34;Armor Class&#34;: &#34;10&#34;,
+                &#34;Hit Points&#34;: &#34;9 (2d8)&#34;,
+                &#34;Speed&#34;: &#34;30 ft.&#34;,
+                &#34;STR&#34;: &#34;10&#34;,
+                &#34;DEX&#34;: &#34;10&#34;,
+                &#34;CON&#34;: &#34;10&#34;,
+                &#34;INT&#34;: &#34;10&#34;,
+                &#34;WIS&#34;: &#34;14&#34;,
+                &#34;CHA&#34;: &#34;11&#34;,
+                &#34;Skills&#34;: &#34;Medicine +4, Religion +2&#34;,
+                &#34;Senses&#34;: &#34;Passive Perception 12&#34;,
+                &#34;Languages&#34;: &#34;Common&#34;,
+                &#34;Challenge&#34;: &#34;1/4 (50 XP)&#34;
+            },
+            {
+                &#34;name&#34;: &#34;Adult Copper Dragon&#34;,
+                &#34;meta&#34;: &#34;Huge dragon, chaotic good&#34;,
+                &#34;Armor Class&#34;: &#34;18 (Natural Armor)&#34;,
+                &#34;Hit Points&#34;: &#34;184 (16d12 + 80)&#34;,
+                &#34;Speed&#34;: &#34;40 ft., climb 40 ft., fly 80 ft. &#34;,
+                &#34;STR&#34;: &#34;23&#34;,
+                &#34;STR_mod&#34;: &#34;(+6)&#34;,
+                &#34;DEX&#34;: &#34;12&#34;,
+                &#34;DEX_mod&#34;: &#34;(+1)&#34;,
+                &#34;CON&#34;: &#34;21&#34;,
+                &#34;CON_mod&#34;: &#34;(+5)&#34;,
+                &#34;INT&#34;: &#34;18&#34;,
+                &#34;INT_mod&#34;: &#34;(+4)&#34;,
+                &#34;WIS&#34;: &#34;15&#34;,
+                &#34;WIS_mod&#34;: &#34;(+2)&#34;,
+                &#34;CHA&#34;: &#34;17&#34;,
+                &#34;CHA_mod&#34;: &#34;(+3)&#34;,
+                &#34;Saving Throws&#34;: &#34;DEX +6, CON +10, WIS +7, CHA +8&#34;,
+                &#34;Skills&#34;: &#34;Deception +8, Perception +12, Stealth +6&#34;,
+                &#34;Damage Vulnerabilities&#34;: &#34;Fire&#34;,
+                &#34;Damage Immunities&#34;: &#34;Acid&#34;,
+                &#34;Damage Resistances&#34;: &#34;Lightning&#34;,
+                &#34;Condition Immunities&#34;: &#34;Charmed&#34;,
+                &#34;Senses&#34;: &#34;Blindsight 60 ft., Darkvision 120 ft.,  Passive Perception 22&#34;,
+                &#34;Languages&#34;: &#34;Common, Draconic&#34;,
+                &#34;Challenge&#34;: &#34;14 (11,500 XP)&#34;,
+                &#34;Traits&#34;: &#34;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Legendary Resistance (3/Day)&lt;/strong&gt;&lt;/em&gt;&#34;,
+                &#34;Actions&#34;: &#34;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Successful Save.&lt;/strong&gt;&lt;/em&gt; The dragon hits.&lt;/p&gt;&#34;,
+                &#34;Legendary Actions&#34;: &#34;&lt;p&gt;The dragon can take&#34;,
+                &#34;img_url&#34;: &#34;https://media-waterdeep.cursecdn.com/avatars/thumbnails/0/22/1000/1000/636238956325913912.jpeg&#34;
+            }
+        ]
+
+    def fake_monster_list(self, monsters: List[Dict]) -&gt; MonsterList:
+        &#34;&#34;&#34;Creates a mocked monsterlist json.&#34;&#34;&#34;
+        with patch(&#34;json.load&#34;, return_value=monsters):
+            return MonsterList()
+
+    def test_monster_name(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s names.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].name == &#34;Aboleth&#34;
+        assert monster_list.monsters[1].name == &#34;Acolyte&#34;
+
+    def test_monster_list_meta(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s metas.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].meta == &#34;Large aberration, lawful evil&#34;
+        assert monster_list.monsters[1].meta == &#34;Medium humanoid, any&#34;
+
+    def test_monster_list_types(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s types.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].types == &#34;aberration&#34;
+        assert monster_list.monsters[1].types == &#34;humanoid&#34;
+
+    def test_monster_list_armor_class(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s armor class.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].armor_class == 17
+        assert monster_list.monsters[1].armor_class == 10
+
+    def test_monster_list_total_hit_points(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s total hit points.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].total_hit_points == 135
+        assert monster_list.monsters[1].total_hit_points == 9
+
+    def test_monster_list_speed(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s speed.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].speed == 10
+        assert monster_list.monsters[1].speed == 30
+
+    def test_monster_list_core_stats(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s core stats.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].strength == 21
+        assert monster_list.monsters[0].dexterity == 9
+        assert monster_list.monsters[0].constitution == 15
+        assert monster_list.monsters[0].intelligence == 18
+        assert monster_list.monsters[0].wisdom == 15
+        assert monster_list.monsters[0].charisma == 18
+        assert monster_list.monsters[1].strength == 10
+        assert monster_list.monsters[1].dexterity == 10
+        assert monster_list.monsters[1].constitution == 10
+        assert monster_list.monsters[1].intelligence == 10
+        assert monster_list.monsters[1].wisdom == 14
+        assert monster_list.monsters[1].charisma == 11
+
+    def test_monster_list_skills(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s skills.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].skills == &#34;History +12, Perception +10&#34;
+        assert monster_list.monsters[1].skills == &#34;Medicine +4, Religion +2&#34;
+
+    def test_monster_list_senses(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s senses.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].senses == &#34;Darkvision 120 ft.&#34;
+        assert monster_list.monsters[1].senses == &#34;Passive Perception 12&#34;
+
+    def test_monster_list_languages(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s languages.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].languages == &#34;Deep Speech, Telepathy 120 ft.&#34;
+        assert monster_list.monsters[1].languages == &#34;Common&#34;
+
+    def test_monster_list_damage_vulnerabilities(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s damage vulnerabilities.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].damage_vulnerabilities == &#34;&#34;
+        assert monster_list.monsters[1].damage_vulnerabilities == &#34;&#34;
+        assert monster_list.monsters[2].damage_vulnerabilities == &#34;Fire&#34;
+
+    def test_monster_list_damage_resistances(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s damage resistances.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].damage_resistances == &#34;&#34;
+        assert monster_list.monsters[1].damage_resistances == &#34;&#34;
+        assert monster_list.monsters[2].damage_resistances == &#34;Lightning&#34;
+
+    def test_monster_list_damage_immunities(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s damage immunities.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].damage_immunities == &#34;&#34;
+        assert monster_list.monsters[1].damage_immunities == &#34;&#34;
+        assert monster_list.monsters[2].damage_immunities == &#34;Acid&#34;
+
+    def test_monster_list_condition_immunities(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s condition immunities.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].condition_immunities == &#34;&#34;
+        assert monster_list.monsters[1].condition_immunities == &#34;&#34;
+        assert monster_list.monsters[2].condition_immunities == &#34;Charmed&#34;
+
+    def test_monster_list_traits(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s traits.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].traits == &#34;Amphibious&#34;
+        assert monster_list.monsters[1].traits == &#34;&#34;
+        assert monster_list.monsters[2].traits == &#34;Legendary Resistance (3/Day)&#34;
+
+    def test_monster_list_actions(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s actions.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].actions == &#34;Tentacle&#34;
+        assert monster_list.monsters[1].actions == &#34;&#34;
+        assert monster_list.monsters[2].actions == &#34;Successful Save. The dragon hits.&#34;
+
+    def test_monster_list_legendary_actions(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s legendary actions.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].legendary_actions == &#34;Detect&#34;
+        assert monster_list.monsters[1].legendary_actions == &#34;&#34;
+        assert monster_list.monsters[2].legendary_actions == &#34;The dragon can take&#34;
+
+    def test_monster_list_saving_throws(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s saving throws.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].saving_throws == &#34;CON +6, INT +8, WIS +6&#34;
+        assert monster_list.monsters[1].saving_throws == &#34;&#34;
+        assert monster_list.monsters[2].saving_throws == &#34;DEX +6, CON +10, WIS +7, CHA +8&#34;
+
+    def test_monster_list_challenge(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s challenge.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].challenge == &#34;10 (5,900 XP)&#34;
+        assert monster_list.monsters[1].challenge == &#34;1/4 (50 XP)&#34;
+        assert monster_list.monsters[2].challenge == &#34;14 (11,500 XP)&#34;
+
+    def test_monster_list_cr(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s cr.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert monster_list.monsters[0].cr == 10.0
+        assert monster_list.monsters[1].cr == 0.25
+        assert monster_list.monsters[2].cr == 14.0
+
+    def test_monster_list_iter(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s list of names are correct and in order.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        monster1: Monster = MagicMock(spec=Monster)
+        monster2: Monster = MagicMock(spec=Monster)
+        monster3: Monster = MagicMock(spec=Monster)
+        monster1.name = &#34;Aboleth&#34;
+        monster2.name = &#34;Acolyte&#34;
+        monster3.name = &#34;Adult Copper Dragon&#34;
+        monster_list._monsters = [monster1, monster2, monster3]
+        name: List[str] = []
+        for x in monster_list:
+            name.append(x.name)
+        assert name == [&#34;Aboleth&#34;, &#34;Acolyte&#34;, &#34;Adult Copper Dragon&#34;]
+
+    def test_monster_list_len_populated(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s list populated.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list(self.sample())
+        assert len(monster_list) == 3
+
+    def test_monster_list_len_not_populated(self) -&gt; None:
+        &#34;&#34;&#34;Unit test for monster&#39;s list unpopulated.&#34;&#34;&#34;
+        monster_list: MonsterList = self.fake_monster_list([])
+        assert len(monster_list) == 0
+        assert monster_list == []</code></pre>
+</details>
+<div class="desc"><p>Class for unit tests of MonsterList.</p></div>
+<h3>Methods</h3>
+<dl>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.fake_monster_list"><code class="name flex">
+<span>def <span class="ident">fake_monster_list</span></span>(<span>self, monsters: List[Dict]) ‑> MonsterEncounter.monsterencounter.data.monsters.MonsterList.MonsterList</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def fake_monster_list(self, monsters: List[Dict]) -&gt; MonsterList:
+    &#34;&#34;&#34;Creates a mocked monsterlist json.&#34;&#34;&#34;
+    with patch(&#34;json.load&#34;, return_value=monsters):
+        return MonsterList()</code></pre>
+</details>
+<div class="desc"><p>Creates a mocked monsterlist json.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.sample"><code class="name flex">
+<span>def <span class="ident">sample</span></span>(<span>self) ‑> List[Dict]</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def sample(self) -&gt; List[Dict]:
+    &#34;&#34;&#34;Returns sample monster data.&#34;&#34;&#34;
+    return [
+        {
+            &#34;name&#34;: &#34;Aboleth&#34;,
+            &#34;meta&#34;: &#34;Large aberration, lawful evil&#34;,
+            &#34;Armor Class&#34;: &#34;17 (Natural Armor)&#34;,
+            &#34;Hit Points&#34;: &#34;135 (18d10 + 36)&#34;,
+            &#34;Speed&#34;: &#34;10 ft.&#34;,
+            &#34;STR&#34;: &#34;21&#34;,
+            &#34;DEX&#34;: &#34;9&#34;,
+            &#34;CON&#34;: &#34;15&#34;,
+            &#34;INT&#34;: &#34;18&#34;,
+            &#34;WIS&#34;: &#34;15&#34;,
+            &#34;CHA&#34;: &#34;18&#34;,
+            &#34;Saving Throws&#34;: &#34;CON +6, INT +8, WIS +6&#34;,
+            &#34;Skills&#34;: &#34;History +12, Perception +10&#34;,
+            &#34;Senses&#34;: &#34;Darkvision 120 ft.&#34;,
+            &#34;Languages&#34;: &#34;Deep Speech, Telepathy 120 ft.&#34;,
+            &#34;Challenge&#34;: &#34;10 (5,900 XP)&#34;,
+            &#34;Traits&#34;: &#34;Amphibious&#34;,
+            &#34;Actions&#34;: &#34;Tentacle&#34;,
+            &#34;Legendary Actions&#34;: &#34;Detect&#34;
+        },
+        {
+            &#34;name&#34;: &#34;Acolyte&#34;,
+            &#34;meta&#34;: &#34;Medium humanoid, any&#34;,
+            &#34;Armor Class&#34;: &#34;10&#34;,
+            &#34;Hit Points&#34;: &#34;9 (2d8)&#34;,
+            &#34;Speed&#34;: &#34;30 ft.&#34;,
+            &#34;STR&#34;: &#34;10&#34;,
+            &#34;DEX&#34;: &#34;10&#34;,
+            &#34;CON&#34;: &#34;10&#34;,
+            &#34;INT&#34;: &#34;10&#34;,
+            &#34;WIS&#34;: &#34;14&#34;,
+            &#34;CHA&#34;: &#34;11&#34;,
+            &#34;Skills&#34;: &#34;Medicine +4, Religion +2&#34;,
+            &#34;Senses&#34;: &#34;Passive Perception 12&#34;,
+            &#34;Languages&#34;: &#34;Common&#34;,
+            &#34;Challenge&#34;: &#34;1/4 (50 XP)&#34;
+        },
+        {
+            &#34;name&#34;: &#34;Adult Copper Dragon&#34;,
+            &#34;meta&#34;: &#34;Huge dragon, chaotic good&#34;,
+            &#34;Armor Class&#34;: &#34;18 (Natural Armor)&#34;,
+            &#34;Hit Points&#34;: &#34;184 (16d12 + 80)&#34;,
+            &#34;Speed&#34;: &#34;40 ft., climb 40 ft., fly 80 ft. &#34;,
+            &#34;STR&#34;: &#34;23&#34;,
+            &#34;STR_mod&#34;: &#34;(+6)&#34;,
+            &#34;DEX&#34;: &#34;12&#34;,
+            &#34;DEX_mod&#34;: &#34;(+1)&#34;,
+            &#34;CON&#34;: &#34;21&#34;,
+            &#34;CON_mod&#34;: &#34;(+5)&#34;,
+            &#34;INT&#34;: &#34;18&#34;,
+            &#34;INT_mod&#34;: &#34;(+4)&#34;,
+            &#34;WIS&#34;: &#34;15&#34;,
+            &#34;WIS_mod&#34;: &#34;(+2)&#34;,
+            &#34;CHA&#34;: &#34;17&#34;,
+            &#34;CHA_mod&#34;: &#34;(+3)&#34;,
+            &#34;Saving Throws&#34;: &#34;DEX +6, CON +10, WIS +7, CHA +8&#34;,
+            &#34;Skills&#34;: &#34;Deception +8, Perception +12, Stealth +6&#34;,
+            &#34;Damage Vulnerabilities&#34;: &#34;Fire&#34;,
+            &#34;Damage Immunities&#34;: &#34;Acid&#34;,
+            &#34;Damage Resistances&#34;: &#34;Lightning&#34;,
+            &#34;Condition Immunities&#34;: &#34;Charmed&#34;,
+            &#34;Senses&#34;: &#34;Blindsight 60 ft., Darkvision 120 ft.,  Passive Perception 22&#34;,
+            &#34;Languages&#34;: &#34;Common, Draconic&#34;,
+            &#34;Challenge&#34;: &#34;14 (11,500 XP)&#34;,
+            &#34;Traits&#34;: &#34;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Legendary Resistance (3/Day)&lt;/strong&gt;&lt;/em&gt;&#34;,
+            &#34;Actions&#34;: &#34;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Successful Save.&lt;/strong&gt;&lt;/em&gt; The dragon hits.&lt;/p&gt;&#34;,
+            &#34;Legendary Actions&#34;: &#34;&lt;p&gt;The dragon can take&#34;,
+            &#34;img_url&#34;: &#34;https://media-waterdeep.cursecdn.com/avatars/thumbnails/0/22/1000/1000/636238956325913912.jpeg&#34;
+        }
+    ]</code></pre>
+</details>
+<div class="desc"><p>Returns sample monster data.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_actions"><code class="name flex">
+<span>def <span class="ident">test_monster_list_actions</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_actions(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s actions.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].actions == &#34;Tentacle&#34;
+    assert monster_list.monsters[1].actions == &#34;&#34;
+    assert monster_list.monsters[2].actions == &#34;Successful Save. The dragon hits.&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's actions.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_armor_class"><code class="name flex">
+<span>def <span class="ident">test_monster_list_armor_class</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_armor_class(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s armor class.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].armor_class == 17
+    assert monster_list.monsters[1].armor_class == 10</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's armor class.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_challenge"><code class="name flex">
+<span>def <span class="ident">test_monster_list_challenge</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_challenge(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s challenge.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].challenge == &#34;10 (5,900 XP)&#34;
+    assert monster_list.monsters[1].challenge == &#34;1/4 (50 XP)&#34;
+    assert monster_list.monsters[2].challenge == &#34;14 (11,500 XP)&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's challenge.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_condition_immunities"><code class="name flex">
+<span>def <span class="ident">test_monster_list_condition_immunities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_condition_immunities(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s condition immunities.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].condition_immunities == &#34;&#34;
+    assert monster_list.monsters[1].condition_immunities == &#34;&#34;
+    assert monster_list.monsters[2].condition_immunities == &#34;Charmed&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's condition immunities.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_core_stats"><code class="name flex">
+<span>def <span class="ident">test_monster_list_core_stats</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_core_stats(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s core stats.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].strength == 21
+    assert monster_list.monsters[0].dexterity == 9
+    assert monster_list.monsters[0].constitution == 15
+    assert monster_list.monsters[0].intelligence == 18
+    assert monster_list.monsters[0].wisdom == 15
+    assert monster_list.monsters[0].charisma == 18
+    assert monster_list.monsters[1].strength == 10
+    assert monster_list.monsters[1].dexterity == 10
+    assert monster_list.monsters[1].constitution == 10
+    assert monster_list.monsters[1].intelligence == 10
+    assert monster_list.monsters[1].wisdom == 14
+    assert monster_list.monsters[1].charisma == 11</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's core stats.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_cr"><code class="name flex">
+<span>def <span class="ident">test_monster_list_cr</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_cr(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s cr.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].cr == 10.0
+    assert monster_list.monsters[1].cr == 0.25
+    assert monster_list.monsters[2].cr == 14.0</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's cr.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_immunities"><code class="name flex">
+<span>def <span class="ident">test_monster_list_damage_immunities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_damage_immunities(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s damage immunities.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].damage_immunities == &#34;&#34;
+    assert monster_list.monsters[1].damage_immunities == &#34;&#34;
+    assert monster_list.monsters[2].damage_immunities == &#34;Acid&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's damage immunities.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_resistances"><code class="name flex">
+<span>def <span class="ident">test_monster_list_damage_resistances</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_damage_resistances(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s damage resistances.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].damage_resistances == &#34;&#34;
+    assert monster_list.monsters[1].damage_resistances == &#34;&#34;
+    assert monster_list.monsters[2].damage_resistances == &#34;Lightning&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's damage resistances.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_vulnerabilities"><code class="name flex">
+<span>def <span class="ident">test_monster_list_damage_vulnerabilities</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_damage_vulnerabilities(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s damage vulnerabilities.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].damage_vulnerabilities == &#34;&#34;
+    assert monster_list.monsters[1].damage_vulnerabilities == &#34;&#34;
+    assert monster_list.monsters[2].damage_vulnerabilities == &#34;Fire&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's damage vulnerabilities.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_iter"><code class="name flex">
+<span>def <span class="ident">test_monster_list_iter</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_iter(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s list of names are correct and in order.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    monster1: Monster = MagicMock(spec=Monster)
+    monster2: Monster = MagicMock(spec=Monster)
+    monster3: Monster = MagicMock(spec=Monster)
+    monster1.name = &#34;Aboleth&#34;
+    monster2.name = &#34;Acolyte&#34;
+    monster3.name = &#34;Adult Copper Dragon&#34;
+    monster_list._monsters = [monster1, monster2, monster3]
+    name: List[str] = []
+    for x in monster_list:
+        name.append(x.name)
+    assert name == [&#34;Aboleth&#34;, &#34;Acolyte&#34;, &#34;Adult Copper Dragon&#34;]</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's list of names are correct and in order.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_languages"><code class="name flex">
+<span>def <span class="ident">test_monster_list_languages</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_languages(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s languages.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].languages == &#34;Deep Speech, Telepathy 120 ft.&#34;
+    assert monster_list.monsters[1].languages == &#34;Common&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's languages.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_legendary_actions"><code class="name flex">
+<span>def <span class="ident">test_monster_list_legendary_actions</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_legendary_actions(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s legendary actions.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].legendary_actions == &#34;Detect&#34;
+    assert monster_list.monsters[1].legendary_actions == &#34;&#34;
+    assert monster_list.monsters[2].legendary_actions == &#34;The dragon can take&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's legendary actions.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_len_not_populated"><code class="name flex">
+<span>def <span class="ident">test_monster_list_len_not_populated</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_len_not_populated(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s list unpopulated.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list([])
+    assert len(monster_list) == 0
+    assert monster_list == []</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's list unpopulated.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_len_populated"><code class="name flex">
+<span>def <span class="ident">test_monster_list_len_populated</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_len_populated(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s list populated.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert len(monster_list) == 3</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's list populated.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_meta"><code class="name flex">
+<span>def <span class="ident">test_monster_list_meta</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_meta(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s metas.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].meta == &#34;Large aberration, lawful evil&#34;
+    assert monster_list.monsters[1].meta == &#34;Medium humanoid, any&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's metas.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_saving_throws"><code class="name flex">
+<span>def <span class="ident">test_monster_list_saving_throws</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_saving_throws(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s saving throws.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].saving_throws == &#34;CON +6, INT +8, WIS +6&#34;
+    assert monster_list.monsters[1].saving_throws == &#34;&#34;
+    assert monster_list.monsters[2].saving_throws == &#34;DEX +6, CON +10, WIS +7, CHA +8&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's saving throws.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_senses"><code class="name flex">
+<span>def <span class="ident">test_monster_list_senses</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_senses(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s senses.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].senses == &#34;Darkvision 120 ft.&#34;
+    assert monster_list.monsters[1].senses == &#34;Passive Perception 12&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's senses.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_skills"><code class="name flex">
+<span>def <span class="ident">test_monster_list_skills</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_skills(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s skills.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].skills == &#34;History +12, Perception +10&#34;
+    assert monster_list.monsters[1].skills == &#34;Medicine +4, Religion +2&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's skills.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_speed"><code class="name flex">
+<span>def <span class="ident">test_monster_list_speed</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_speed(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s speed.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].speed == 10
+    assert monster_list.monsters[1].speed == 30</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's speed.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_total_hit_points"><code class="name flex">
+<span>def <span class="ident">test_monster_list_total_hit_points</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_total_hit_points(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s total hit points.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].total_hit_points == 135
+    assert monster_list.monsters[1].total_hit_points == 9</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's total hit points.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_traits"><code class="name flex">
+<span>def <span class="ident">test_monster_list_traits</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_traits(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s traits.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].traits == &#34;Amphibious&#34;
+    assert monster_list.monsters[1].traits == &#34;&#34;
+    assert monster_list.monsters[2].traits == &#34;Legendary Resistance (3/Day)&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's traits.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_types"><code class="name flex">
+<span>def <span class="ident">test_monster_list_types</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_list_types(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s types.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].types == &#34;aberration&#34;
+    assert monster_list.monsters[1].types == &#34;humanoid&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's types.</p></div>
+</dd>
+<dt id="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_name"><code class="name flex">
+<span>def <span class="ident">test_monster_name</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def test_monster_name(self) -&gt; None:
+    &#34;&#34;&#34;Unit test for monster&#39;s names.&#34;&#34;&#34;
+    monster_list: MonsterList = self.fake_monster_list(self.sample())
+    assert monster_list.monsters[0].name == &#34;Aboleth&#34;
+    assert monster_list.monsters[1].name == &#34;Acolyte&#34;</code></pre>
+</details>
+<div class="desc"><p>Unit test for monster's names.</p></div>
+</dd>
+</dl>
+</dd>
+</dl>
+</section>
+</article>
+<nav id="sidebar">
+<div class="toc">
+<ul></ul>
+</div>
+<ul id="index">
+<li><h3>Super-module</h3>
+<ul>
+<li><code><a title="python.test.monsterencounter.data.testMonsters" href="index.html">python.test.monsterencounter.data.testMonsters</a></code></li>
+</ul>
+</li>
+<li><h3><a href="#header-classes">Classes</a></h3>
+<ul>
+<li>
+<h4><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList">TestMonsterList</a></code></h4>
+<ul class="">
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.fake_monster_list" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.fake_monster_list">fake_monster_list</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.sample" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.sample">sample</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_actions" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_actions">test_monster_list_actions</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_armor_class" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_armor_class">test_monster_list_armor_class</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_challenge" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_challenge">test_monster_list_challenge</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_condition_immunities" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_condition_immunities">test_monster_list_condition_immunities</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_core_stats" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_core_stats">test_monster_list_core_stats</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_cr" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_cr">test_monster_list_cr</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_immunities" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_immunities">test_monster_list_damage_immunities</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_resistances" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_resistances">test_monster_list_damage_resistances</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_vulnerabilities" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_damage_vulnerabilities">test_monster_list_damage_vulnerabilities</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_iter" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_iter">test_monster_list_iter</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_languages" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_languages">test_monster_list_languages</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_legendary_actions" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_legendary_actions">test_monster_list_legendary_actions</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_len_not_populated" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_len_not_populated">test_monster_list_len_not_populated</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_len_populated" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_len_populated">test_monster_list_len_populated</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_meta" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_meta">test_monster_list_meta</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_saving_throws" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_saving_throws">test_monster_list_saving_throws</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_senses" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_senses">test_monster_list_senses</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_skills" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_skills">test_monster_list_skills</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_speed" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_speed">test_monster_list_speed</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_total_hit_points" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_total_hit_points">test_monster_list_total_hit_points</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_traits" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_traits">test_monster_list_traits</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_types" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_list_types">test_monster_list_types</a></code></li>
+<li><code><a title="python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_name" href="#python.test.monsterencounter.data.testMonsters.test_MonsterList.TestMonsterList.test_monster_name">test_monster_name</a></code></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</main>
+<footer id="footer">
+<p>Generated by <a href="https://pdoc3.github.io/pdoc" title="pdoc: Python API documentation generator"><cite>pdoc</cite> 0.11.6</a>.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>flake8 violations: MonsterEncounter/monsterencounter/gui/MonsterPanel.py</title>
+      <meta http-equiv="Content-Type" value="text/html; charset=UTF-8">
+      <link rel="stylesheet" href="styles.css">
+<script>
+function bindHandler(link) {
+   var code = link.getAttribute('data-code');
+   var key = location.pathname + '#' + code;
+
+   var ul = link.parentNode.querySelector('.details');
+   if (sessionStorage[key] != 'open') {
+      ul.style.display = 'none';
+   }
+   link.addEventListener('click', function (event) {
+      if (!ul.style.display || ul.style.display == 'none') {
+         ul.style.display = 'block';
+         sessionStorage[key] = 'open';
+      } else {
+         ul.style.display = 'none';
+         sessionStorage[key] = 'closed';
+      }
+   });
+}
+
+window.addEventListener('DOMContentLoaded', function () {
+   var links = document.querySelectorAll('#index > li > a');
+   for (var i = 0; i < links.length; i++) {
+      bindHandler(links[i]);
+   }
+});
+</script>
+   </head>
+   <body>
+      <div id="masthead" class="sev-2"></div>
+      <div id="page">
+         <p id="srclink">
+            <a title="View full annotated source"
+               href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html">
+               <img src="file.svg" alt="&#x2261;">
+            </a></p>
+         <h1>
+            <a href="index.html">
+               <img src="back.svg" alt="&#x2B05;">
+               MonsterEncounter/monsterencounter/gui/MonsterPanel.py
+            </a>
+         </h1>
+
+         <ul id="index">
+         
+         <li>
+            <a data-code="E501">
+               <span class="count sev-2">
+                  47
+               </span>
+               <strong>E501:</strong> line too long (96 > 79 characters)
+               
+                  (and 26 similar)
+               
+            </a>
+            <ul class="details">
+            <li>
+               
+               <p>Line too long (96 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l20">
+                  <tt><i>20</i>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">master</span><span class="p">,</span> <span class="n">monster</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Monster</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">buttons</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (91 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l45">
+                  <tt><i>45</i>         <span class="bp">self</span><span class="o">.</span><span class="n">_canvas</span><span class="o">.</span><span class="n">create_window</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="n">window</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">anchor</span><span class="o">=</span><span class="s2">"nw"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="s2">"content"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (116 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l46">
+                  <tt><i>46</i>         <span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="o">.</span><span class="n">bind</span><span class="p">(</span><span class="s2">"&lt;Configure&gt;"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">event</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_canvas</span><span class="o">.</span><span class="n">configure</span><span class="p">(</span><span class="n">scrollregion</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_canvas</span><span class="o">.</span><span class="n">bbox</span><span class="p">(</span><span class="s2">"all"</span><span class="p">)))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (112 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l47">
+                  <tt><i>47</i>         <span class="bp">self</span><span class="o">.</span><span class="n">_canvas</span><span class="o">.</span><span class="n">bind</span><span class="p">(</span><span class="s2">"&lt;Configure&gt;"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">event</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_canvas</span><span class="o">.</span><span class="n">itemconfigure</span><span class="p">(</span><span class="s2">"content"</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="n">event</span><span class="o">.</span><span class="n">width</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (101 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l61">
+                  <tt><i>61</i>         <span class="n">challenge</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Challenge Rating: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">challenge</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (83 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l62">
+                  <tt><i>62</i>         <span class="n">challenge</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">row</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">columnspan</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">padx</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">pady</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">sticky</span><span class="o">=</span><span class="s2">"SEW"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (82 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l65">
+                  <tt><i>65</i>         <span class="n">cr</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Adjusted CR: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">cr</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (90 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l72">
+                  <tt><i>72</i>         <span class="bp">self</span><span class="o">.</span><span class="n">_difficulty</span><span class="p">:</span> <span class="n">tk</span><span class="o">.</span><span class="n">StringVar</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">StringVar</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">difficulty</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (96 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l74">
+                  <tt><i>74</i>         <span class="n">difficulty_combo</span><span class="p">:</span> <span class="n">Combobox</span> <span class="o">=</span> <span class="n">Combobox</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">textvariable</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_difficulty</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (96 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l83">
+                  <tt><i>83</i>         <span class="n">strength</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Strength: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">strength</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (107 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l86">
+                  <tt><i>86</i>         <span class="n">strength_mod</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Strength Mod: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">strength_mod</span><span class="p">()</span><span class="si">:</span><span class="s2">+</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (99 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l90">
+                  <tt><i>90</i>         <span class="n">dexterity</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Dexterity: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">dexterity</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (110 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l93">
+                  <tt><i>93</i>         <span class="n">dexterity_mod</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Dexterity Mod: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">dexterity_mod</span><span class="p">()</span><span class="si">:</span><span class="s2">+</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (108 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l97">
+                  <tt><i>97</i>         <span class="n">constitution</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Constitution: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">constitution</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (119 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l100">
+                  <tt><i>100</i>         <span class="n">constitution_mod</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Constitution Mod: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">constitution_mod</span><span class="p">()</span><span class="si">:</span><span class="s2">+</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (108 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l104">
+                  <tt><i>104</i>         <span class="n">intelligence</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Intelligence: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">intelligence</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (119 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l107">
+                  <tt><i>107</i>         <span class="n">intelligence_mod</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Intelligence Mod: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">intelligence_mod</span><span class="p">()</span><span class="si">:</span><span class="s2">+</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (90 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l111">
+                  <tt><i>111</i>         <span class="n">wisdom</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Wisdom: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">wisdom</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (101 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l114">
+                  <tt><i>114</i>         <span class="n">wisdom_mod</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Wisdom Mod: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">wisdom_mod</span><span class="p">()</span><span class="si">:</span><span class="s2">+</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (96 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l118">
+                  <tt><i>118</i>         <span class="n">charisma</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Charisma: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">charisma</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (107 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l121">
+                  <tt><i>121</i>         <span class="n">charisma_mod</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Charisma Mod: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">charisma_mod</span><span class="p">()</span><span class="si">:</span><span class="s2">+</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (99 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l129">
+                  <tt><i>129</i>         <span class="n">armor</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Armor Class: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">armor_class</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (84 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l136">
+                  <tt><i>136</i>         <span class="bp">self</span><span class="o">.</span><span class="n">_current_hp</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">StringVar</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">current_hit_points</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (88 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l137">
+                  <tt><i>137</i>         <span class="n">chp_entry</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Entry</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">textvariable</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_current_hp</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (92 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l139">
+                  <tt><i>139</i>         <span class="n">title</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"/"</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">total_hit_points</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (87 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l143">
+                  <tt><i>143</i>         <span class="n">speed</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Speed: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">speed</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (104 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l147">
+                  <tt><i>147</i>         <span class="n">saving</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Saving Throws: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">saving_throws</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (85 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l151">
+                  <tt><i>151</i>         <span class="n">skills</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Skills: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">skills</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (85 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l155">
+                  <tt><i>155</i>         <span class="n">senses</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Senses: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">senses</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (93 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l159">
+                  <tt><i>159</i>         <span class="n">language</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Languages: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">languages</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (124 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l164">
+                  <tt><i>164</i>             <span class="n">vuln</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Damage Vulnerabilities: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">damage_vulnerabilities</span><span class="p">),</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (118 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l170">
+                  <tt><i>170</i>             <span class="n">resist</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Damage Resistances: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">damage_resistances</span><span class="p">),</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (120 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l176">
+                  <tt><i>176</i>             <span class="n">dam_immune</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Damage Immunities: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">damage_immunities</span><span class="p">),</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (127 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l182">
+                  <tt><i>182</i>             <span class="n">cond_immune</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Condition Immunities: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">condition_immunities</span><span class="p">),</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (104 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l189">
+                  <tt><i>189</i>             <span class="n">traits</span><span class="p">:</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Traits: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">traits</span><span class="p">),</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (83 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l190">
+                  <tt><i>190</i>                                         <span class="n">wraplength</span><span class="o">=</span><span class="mi">500</span><span class="p">,</span> <span class="n">justify</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">anchor</span><span class="o">=</span><span class="s2">"w"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (87 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l191">
+                  <tt><i>191</i>             <span class="n">traits</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">row</span><span class="o">=</span><span class="mi">25</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">columnspan</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">padx</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">pady</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">sticky</span><span class="o">=</span><span class="s2">"NSEW"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (107 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l194">
+                  <tt><i>194</i>             <span class="n">actions</span><span class="p">:</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Actions: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">actions</span><span class="p">),</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (84 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l195">
+                  <tt><i>195</i>                                          <span class="n">wraplength</span><span class="o">=</span><span class="mi">500</span><span class="p">,</span> <span class="n">justify</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">anchor</span><span class="o">=</span><span class="s2">"w"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (88 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l196">
+                  <tt><i>196</i>             <span class="n">actions</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">row</span><span class="o">=</span><span class="mi">26</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">columnspan</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">padx</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">pady</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">sticky</span><span class="o">=</span><span class="s2">"NSEW"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (126 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l199">
+                  <tt><i>199</i>             <span class="n">legend</span><span class="p">:</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span> <span class="o">=</span> <span class="n">tk</span><span class="o">.</span><span class="n">Label</span><span class="p">(</span><span class="n">master</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_frame</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Legendary Actions: "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">legendary_actions</span><span class="p">),</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (83 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l200">
+                  <tt><i>200</i>                                         <span class="n">wraplength</span><span class="o">=</span><span class="mi">500</span><span class="p">,</span> <span class="n">justify</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">anchor</span><span class="o">=</span><span class="s2">"w"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (87 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l201">
+                  <tt><i>201</i>             <span class="n">legend</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">row</span><span class="o">=</span><span class="mi">27</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">columnspan</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">padx</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">pady</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">sticky</span><span class="o">=</span><span class="s2">"NSEW"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (82 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l216">
+                  <tt><i>216</i>             <span class="bp">self</span><span class="o">.</span><span class="n">_dice_result</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">row</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">padx</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">pady</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">sticky</span><span class="o">=</span><span class="s2">"NSEW"</span><span class="p">)</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (80 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l220">
+                  <tt><i>220</i>                                    <span class="n">command</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="o">=</span><span class="n">sides</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">rolling_dice</span><span class="p">(</span><span class="n">x</span><span class="p">))</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (81 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l230">
+                  <tt><i>230</i>                 <span class="k">if</span> <span class="nb">int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_current_hp</span><span class="o">.</span><span class="n">get</span><span class="p">())</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">total_hit_points</span><span class="p">:</span></tt>
+               </a>
+            </li><li>
+               
+               <p>Line too long (82 > 79 characters):</p>
+               
+               <a href="MonsterEncounter.monsterencounter.gui.MonsterPanel.source.html#l231">
+                  <tt><i>231</i>                     <span class="bp">self</span><span class="o">.</span><span class="n">_monster</span><span class="o">.</span><span class="n">current_hit_points</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_current_hp</span><span class="o">.</span><span class="n">get</span><span class="p">())</span></tt>
+               </a>
+            </li>
+            </ul>
+         </li>
+         
+         </ul>
+      </div>
+   </body>
+</html>
