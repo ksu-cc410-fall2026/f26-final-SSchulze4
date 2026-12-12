@@ -2,9 +2,26 @@
 
 **Student:** SSchulze4
 
-
-
-
+README:
+  This program takes the srd_5e_monsters.json and reads it through the MonsterList class,
+  which in turn creates a list of Monster objects with their statistic filled out. After
+  the list is complete it is then used to create 14 separate lists based on each monster's
+  type including a 15th list (which is just the full monster list) in the Menu class. The
+  Encounter and MonsterSearch class get monsters added to its list to keep track of the
+  encounter and searches for monsters by name and challenge rating level respectively.
+  For user interaction it starts with an abstract parent class for the panels, the PrimaryWindow
+  which houses 2 separate panels in it: Menu/List/Monster on the left and Encounter on the
+  right. Once the file is ran from the command line "python3 -m MonsterEncounter" it will
+  open the gui with the PrimaryWindow, which will then load both the menu and encounter panels
+  respectively. The EncounterPanel (OrderPanel) keeps track of each monster added to it in a Treeview,
+  with buttons to edit and delete a selected monster, while a third button "New Encounter" clears the
+  encounter list to begin anew. The TypePanel accepts a given list from the MenuPanel (or nothing
+  if they just want to search) which will show in decending order. Selecting a monster from this
+  list will then pass it onto the MonsterPanel. In each MonsterPanel there are buttons for dice
+  (D20, D12, D10, D8, D6, D4) and clicking them produces a number between that range. They may also
+  change each monsters current hp as long as its >= 0 and <= its total hp, has options of enums to
+  change the monster to Normal, Minion, or Boss. Normal sets its stats to base value, minion subtracts
+  2 from each stat and halves hp, while boss adds 2 to each stat and multiplies hp by 1.5.
 
 User Documentation:
   Step 1: Once the app is open, it will take you to the main window.
