@@ -1,0 +1,243 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="2373" dy="2607" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="Monster" vertex="1">
+          <mxGeometry height="656" width="420" x="780" y="-1070" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--3" parent="zkfFHV4jXpPFQw0GAbJ--0" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- name: str &lt;&lt;get, set&gt;&gt;&#xa;- meta: str &lt;&lt;get, set&gt;&gt;&#xa;- types: str &lt;&lt;get, set&gt;&gt;&#xa;- armor_class: int&lt;&lt;get, set&gt;&gt;&#xa;- total_hit_points: int &lt;&lt;get, set&gt;&gt;&#xa;- current_hit_points: int {current_hit_points: &lt;= total_hit_points}&lt;&lt;get, set&gt;&gt;&#xa;- speed: int &lt;&lt;get, set&gt;&gt;&#xa;- strength: int &lt;&lt;get, set&gt;&gt;&#xa;- dexerity: int &lt;&lt;get, set&gt;&gt;&#xa;- constitution: int &lt;&lt;get, set&gt;&gt;&#xa;- intelligence: int &lt;&lt;get, set&gt;&gt;&#xa;- wisdom: int &lt;&lt;get, set&gt;&gt;&#xa;- charisma: int &lt;&lt;get, set&gt;&gt;&#xa;- skills: str &lt;&lt;get, set&gt;&gt;&#xa;- senses: str &lt;&lt;get, set&gt;&gt;&#xa;- languages: str &lt;&lt;get, set&gt;&gt;&#xa;- challenge: str &lt;&lt;get, set&gt;&gt;&#xa;- cr: float &lt;&lt;get, set&gt;&gt;&#xa;- difficulty: Difficulty &lt;&lt;get, set&gt;&gt;&#xa;- original_stats: Dict &lt;&lt;get, set&gt;&gt;&#xa;- damage_immunities: str &lt;&lt;get, set&gt;&gt;&#xa;- damage_resistances: str &lt;&lt;get, set&gt;&gt;&#xa;- damage_vulnerabilities: str &lt;&lt;get, set&gt;&gt;&#xa;- condition_immunities: str &lt;&lt;get, set&gt;&gt;&#xa;- traits: str &lt;&lt;get, set&gt;&gt;&#xa;- actions: str &lt;&lt;get, set&gt;&gt;&#xa;- legendary_actions: str &lt;&lt;get, set&gt;&gt;&#xa;- saving_throws: str &lt;&lt;get, set&gt;&gt;" vertex="1">
+          <mxGeometry height="404" width="420" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--4" parent="zkfFHV4jXpPFQw0GAbJ--0" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="420" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--5" parent="zkfFHV4jXpPFQw0GAbJ--0" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ strength_mod(): int&#xa;+ dexterity_mod(): int&#xa;+ constitution_mod(): int&#xa;+ intelligence_mod(): int&#xa;+ wisdom_mod(): int&#xa;+ charisma_mod(): int&#xa;+ save_original_stats(): None&#xa;+ str(): str&#xa;+ eq(object): bool" vertex="1">
+          <mxGeometry height="168" width="420" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-57" edge="1" parent="zkfFHV4jXpPFQw0GAbJ--0" source="zkfFHV4jXpPFQw0GAbJ--0" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.017;entryY=0.604;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="zkfFHV4jXpPFQw0GAbJ--3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="&lt;&lt;enum&gt;&gt; Difficulty" vertex="1">
+          <mxGeometry height="88" width="160" x="420" y="-748" as="geometry">
+            <mxRectangle height="26" width="160" x="-50" y="258" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--8" parent="zkfFHV4jXpPFQw0GAbJ--6" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="Minion&#xa;Normal&#xa;Boss" vertex="1">
+          <mxGeometry height="54" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--9" parent="zkfFHV4jXpPFQw0GAbJ--6" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--12" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zkfFHV4jXpPFQw0GAbJ--6" style="endArrow=block;endSize=10;endFill=0;shadow=0;strokeWidth=1;rounded=0;curved=0;edgeStyle=elbowEdgeStyle;elbow=vertical;" target="zkfFHV4jXpPFQw0GAbJ--0" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="200" y="203" as="sourcePoint" />
+            <mxPoint x="200" y="203" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--13" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="MonsterSearch" vertex="1">
+          <mxGeometry height="144" width="270" x="330" y="360" as="geometry">
+            <mxRectangle height="26" width="170" x="340" y="380" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--14" parent="zkfFHV4jXpPFQw0GAbJ--13" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ find_monster_name(name: str): List&lt;Monster&gt;&#xa;+ find_monster_cr(cr: str): List&lt;Monster&gt;" vertex="1">
+          <mxGeometry height="50" width="270" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--15" parent="zkfFHV4jXpPFQw0GAbJ--13" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="18" width="270" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-1" parent="zkfFHV4jXpPFQw0GAbJ--13" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1">
+          <mxGeometry height="50" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--16" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zkfFHV4jXpPFQw0GAbJ--13" style="endArrow=block;endSize=10;endFill=0;shadow=0;strokeWidth=1;rounded=0;curved=0;edgeStyle=elbowEdgeStyle;elbow=vertical;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="210" y="373" as="sourcePoint" />
+            <mxPoint x="590" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--17" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="MonsterList" vertex="1">
+          <mxGeometry height="138" width="160" x="508" y="120" as="geometry">
+            <mxRectangle height="26" width="160" x="550" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--21" parent="zkfFHV4jXpPFQw0GAbJ--17" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- monsters: List&lt;Monster&gt;" vertex="1">
+          <mxGeometry height="26" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--23" parent="zkfFHV4jXpPFQw0GAbJ--17" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--24" parent="zkfFHV4jXpPFQw0GAbJ--17" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ iter(): Iterator&lt;Monster&gt;" vertex="1">
+          <mxGeometry height="26" width="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--25" parent="zkfFHV4jXpPFQw0GAbJ--17" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ len(): int&#xa;+ getitem(index: int): Monster&#xa;+ eq(other: object): bool" vertex="1">
+          <mxGeometry height="52" width="160" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-6" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="zkfFHV4jXpPFQw0GAbJ--17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-58" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="zkfFHV4jXpPFQw0GAbJ--5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-62" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-2" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="Menu" vertex="1">
+          <mxGeometry height="380" width="440" x="500" y="-362" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-3" parent="vcK99fWdUaE45YF0xBcg-2" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- monster_list: MonsterList" vertex="1">
+          <mxGeometry height="24" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-4" parent="vcK99fWdUaE45YF0xBcg-2" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-5" parent="vcK99fWdUaE45YF0xBcg-2" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ monsters(): List&lt;Monster&gt;&#xa;+ aberration(): List&lt;Monster&gt;&#xa;+ beast(): List&lt;Monster&gt;&#xa;+ celestial(): List&lt;Monster&gt;&#xa;+ construct(): List&lt;Monster&gt;&#xa;+ dragon(): List&lt;Monster&gt;&#xa;+ elemental(): List&lt;Monster&gt;&#xa;+ fey(): List&lt;Monster&gt;&#xa;+ fiend(): List&lt;Monster&gt;&#xa;+ giant(): List&lt;Monster&gt;&#xa;+ humanoid(): List&lt;Monster&gt;&#xa;+ monstrosity(): List&lt;Monster&gt;&#xa;+ ooze(): List&lt;Monster&gt;&#xa;+ plant(): List&lt;Monster&gt;&#xa;+ undead(): List&lt;Monster&gt;&#xa;+ full(): List&lt;Monster&gt;&#xa;+ iter(): Iterator&lt;Monster&gt;&#xa;+ filter_cr(menu: Iterable&lt;Monster&gt;, crmin: int, crmax: int): List&lt;Monster&gt;&#xa;+ filter_health(menu: Iterable&lt;Monster&gt;, hpmin: int, hpmax: int): List&lt;Monster&gt;&#xa;+ filter_legendary(menu: Iterable&lt;Monster&gt;): List&lt;Monster&gt;" vertex="1">
+          <mxGeometry height="302" width="440" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-59" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="zkfFHV4jXpPFQw0GAbJ--3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-61" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="Encounter" vertex="1">
+          <mxGeometry height="240" width="440" x="1300" y="-70" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-8" parent="vcK99fWdUaE45YF0xBcg-7" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- monster_list: MonsterList&#xa;- totalcr: float &lt;&lt;get&gt;&gt;" vertex="1">
+          <mxGeometry height="50" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-9" parent="vcK99fWdUaE45YF0xBcg-7" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-10" parent="vcK99fWdUaE45YF0xBcg-7" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ iter(): Iterator&lt;Monster&gt;&#xa;+ len(): int&#xa;+ contains(monster: Monster) bool&#xa;+ add_monster(monster: Monster): None&#xa;+ remove_monster(monster: Monster): None&#xa;+ getitem(index: int): Monster&#xa;+ enemies(): int&#xa;+ clear(): None&#xa;+ eq(other: object): bool" vertex="1">
+          <mxGeometry height="156" width="440" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-48" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-15" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-15" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="MenuPanel" vertex="1">
+          <mxGeometry height="120" width="440" x="1800" y="-510" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-16" parent="vcK99fWdUaE45YF0xBcg-15" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- master: tk.Tk" vertex="1">
+          <mxGeometry height="50" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-17" parent="vcK99fWdUaE45YF0xBcg-15" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-18" parent="vcK99fWdUaE45YF0xBcg-15" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ action_performed(monsters: List&lt;Monster&gt;): None" vertex="1">
+          <mxGeometry height="26" width="440" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-19" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="MonsterPanel" vertex="1">
+          <mxGeometry height="240" width="440" x="1960" y="-1020" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-20" parent="vcK99fWdUaE45YF0xBcg-19" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="# master: Frame&#xa;# buttons: bool&#xa;# monster: Monster&#xa;# canvas: tk.Canvas&#xa;# scrollbar: tk.Scrollbar&#xa;# frame: tk.Frame&#xa;# difficulty: tk.StringVar&#xa;# current_hp: tk.StringVar&#xa;# dice_result: tk.Label" vertex="1">
+          <mxGeometry height="136" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-21" parent="vcK99fWdUaE45YF0xBcg-19" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-22" parent="vcK99fWdUaE45YF0xBcg-19" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ action_performed(text: str): None&#xa;+ rolling_dice(sides: int): None" vertex="1">
+          <mxGeometry height="50" width="440" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-45" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-23" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-23" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="ParentPanel" vertex="1">
+          <mxGeometry height="100" width="440" x="2270" y="-30" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-25" parent="vcK99fWdUaE45YF0xBcg-23" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-26" parent="vcK99fWdUaE45YF0xBcg-23" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ subclasshook(subclass: type) bool&#xa;+ load_order_panel(): None&#xa;+ save_monster(Monster: Monster): None" vertex="1">
+          <mxGeometry height="66" width="440" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-49" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-27" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-55" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-27" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-27" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="PrimaryWindow" vertex="1">
+          <mxGeometry height="168" width="440" x="1790" y="-280" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-28" parent="vcK99fWdUaE45YF0xBcg-27" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- encounter: Encounter&#xa;- main: tk.Frame&#xa;- sidebar: tk.Frame" vertex="1">
+          <mxGeometry height="50" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-29" parent="vcK99fWdUaE45YF0xBcg-27" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-30" parent="vcK99fWdUaE45YF0xBcg-27" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ load_order_panel(): None&#xa;+ load_panel(panel: tk.Frame): None&#xa;+ save_monster(monster: Monster): None&#xa;+ new_encounter(): Encounter" vertex="1">
+          <mxGeometry height="76" width="440" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-47" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-31" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-31" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="TypePanel" vertex="1">
+          <mxGeometry height="190" width="440" x="1460" y="-760" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-32" parent="vcK99fWdUaE45YF0xBcg-31" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- master: tk.Tk&#xa;# monsters: List&lt;Monster&gt;&#xa;# canvas: tk.Canvas&#xa;# scrollbar: tk.Scrollbar&#xa;# frame: tk.Frame&#xa;# search: tk.StringVar" vertex="1">
+          <mxGeometry height="100" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-33" parent="vcK99fWdUaE45YF0xBcg-31" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-34" parent="vcK99fWdUaE45YF0xBcg-31" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ action_performed(monster): None&#xa;+ search_monsters(): None" vertex="1">
+          <mxGeometry height="46" width="440" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-43" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-39" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-39" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="OrderPanel" vertex="1">
+          <mxGeometry height="190" width="440" x="2320" y="-660" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-40" parent="vcK99fWdUaE45YF0xBcg-39" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" value="- master: tk.Tk&#xa;- encounter: Encounter&#xa;- monsters: List&lt;Monster&gt;&#xa;- monster_list: Treeview&#xa;- total_cr_num: tk.Label" vertex="1">
+          <mxGeometry height="84" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-41" parent="vcK99fWdUaE45YF0xBcg-39" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-42" parent="vcK99fWdUaE45YF0xBcg-39" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ action_performed(text: str): None&#xa;+ save_monster(monster: Monster): None&#xa;- update_encounter(): None" vertex="1">
+          <mxGeometry height="46" width="440" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-50" parent="WIyWlLk6GJQsqaUBKTNV-1" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" value="Main" vertex="1">
+          <mxGeometry height="190" width="440" x="1800" y="150" as="geometry">
+            <mxRectangle height="26" width="160" x="230" y="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-52" parent="vcK99fWdUaE45YF0xBcg-50" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-53" parent="vcK99fWdUaE45YF0xBcg-50" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ main(args: List&lt;str&gt;): None" vertex="1">
+          <mxGeometry height="46" width="440" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-54" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-30" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-56" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="vcK99fWdUaE45YF0xBcg-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="vcK99fWdUaE45YF0xBcg-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vcK99fWdUaE45YF0xBcg-60" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zkfFHV4jXpPFQw0GAbJ--3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="vcK99fWdUaE45YF0xBcg-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,1131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="generator" content="pdoc3 0.11.6">
+<title>MonsterEncounter.monsterencounter.data.monsters.Monster API documentation</title>
+<meta name="description" content="Method for the monster package …">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/sanitize.min.css" integrity="sha512-y1dtMcuvtTMJc1yPgEqF0ZjQbhnc/bFhyvIyVNb9Zk5mIGtqVaAB1Ttl28su8AvFMOY0EwRbAe+HCLqj6W7/KA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/typography.min.css" integrity="sha512-Y1DYSb995BAfxobCkKepB1BqJJTPrOp3zPL74AWFugHHmmdcvO+C48WLrUOlhGMc0QG7AE3f7gmvvcrmX2fDoA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css" crossorigin>
+<style>:root{--highlight-color:#fe9}.flex{display:flex !important}body{line-height:1.5em}#content{padding:20px}#sidebar{padding:1.5em;overflow:hidden}#sidebar > *:last-child{margin-bottom:2cm}.http-server-breadcrumbs{font-size:130%;margin:0 0 15px 0}#footer{font-size:.75em;padding:5px 30px;border-top:1px solid #ddd;text-align:right}#footer p{margin:0 0 0 1em;display:inline-block}#footer p:last-child{margin-right:30px}h1,h2,h3,h4,h5{font-weight:300}h1{font-size:2.5em;line-height:1.1em}h2{font-size:1.75em;margin:2em 0 .50em 0}h3{font-size:1.4em;margin:1.6em 0 .7em 0}h4{margin:0;font-size:105%}h1:target,h2:target,h3:target,h4:target,h5:target,h6:target{background:var(--highlight-color);padding:.2em 0}a{color:#058;text-decoration:none;transition:color .2s ease-in-out}a:visited{color:#503}a:hover{color:#b62}.title code{font-weight:bold}h2[id^="header-"]{margin-top:2em}.ident{color:#900;font-weight:bold}pre code{font-size:.8em;line-height:1.4em;padding:1em;display:block}code{background:#f3f3f3;font-family:"DejaVu Sans Mono",monospace;padding:1px 4px;overflow-wrap:break-word}h1 code{background:transparent}pre{border-top:1px solid #ccc;border-bottom:1px solid #ccc;margin:1em 0}#http-server-module-list{display:flex;flex-flow:column}#http-server-module-list div{display:flex}#http-server-module-list dt{min-width:10%}#http-server-module-list p{margin-top:0}.toc ul,#index{list-style-type:none;margin:0;padding:0}#index code{background:transparent}#index h3{border-bottom:1px solid #ddd}#index ul{padding:0}#index h4{margin-top:.6em;font-weight:bold}@media (min-width:200ex){#index .two-column{column-count:2}}@media (min-width:300ex){#index .two-column{column-count:3}}dl{margin-bottom:2em}dl dl:last-child{margin-bottom:4em}dd{margin:0 0 1em 3em}#header-classes + dl > dd{margin-bottom:3em}dd dd{margin-left:2em}dd p{margin:10px 0}.name{background:#eee;font-size:.85em;padding:5px 10px;display:inline-block;min-width:40%}.name:hover{background:#e0e0e0}dt:target .name{background:var(--highlight-color)}.name > span:first-child{white-space:nowrap}.name.class > span:nth-child(2){margin-left:.4em}.inherited{color:#999;border-left:5px solid #eee;padding-left:1em}.inheritance em{font-style:normal;font-weight:bold}.desc h2{font-weight:400;font-size:1.25em}.desc h3{font-size:1em}.desc dt code{background:inherit}.source > summary,.git-link-div{color:#666;text-align:right;font-weight:400;font-size:.8em;text-transform:uppercase}.source summary > *{white-space:nowrap;cursor:pointer}.git-link{color:inherit;margin-left:1em}.source pre{max-height:500px;overflow:auto;margin:0}.source pre code{font-size:12px;overflow:visible;min-width:max-content}.hlist{list-style:none}.hlist li{display:inline}.hlist li:after{content:',\2002'}.hlist li:last-child:after{content:none}.hlist .hlist{display:inline;padding-left:1em}img{max-width:100%}td{padding:0 .5em}.admonition{padding:.1em 1em;margin:1em 0}.admonition-title{font-weight:bold}.admonition.note,.admonition.info,.admonition.important{background:#aef}.admonition.todo,.admonition.versionadded,.admonition.tip,.admonition.hint{background:#dfd}.admonition.warning,.admonition.versionchanged,.admonition.deprecated{background:#fd4}.admonition.error,.admonition.danger,.admonition.caution{background:lightpink}</style>
+<style media="screen and (min-width: 700px)">@media screen and (min-width:700px){#sidebar{width:30%;height:100vh;overflow:auto;position:sticky;top:0}#content{width:70%;max-width:100ch;padding:3em 4em;border-left:1px solid #ddd}pre code{font-size:1em}.name{font-size:1em}main{display:flex;flex-direction:row-reverse;justify-content:flex-end}.toc ul ul,#index ul ul{padding-left:1em}.toc > ul > li{margin-top:.5em}}</style>
+<style media="print">@media print{#sidebar h1{page-break-before:always}.source{display:none}}@media print{*{background:transparent !important;color:#000 !important;box-shadow:none !important;text-shadow:none !important}a[href]:after{content:" (" attr(href) ")";font-size:90%}a[href][title]:after{content:none}abbr[title]:after{content:" (" attr(title) ")"}.ir a:after,a[href^="javascript:"]:after,a[href^="#"]:after{content:""}pre,blockquote{border:1px solid #999;page-break-inside:avoid}thead{display:table-header-group}tr,img{page-break-inside:avoid}img{max-width:100% !important}@page{margin:0.5cm}p,h2,h3{orphans:3;widows:3}h1,h2,h3,h4,h5,h6{page-break-after:avoid}}</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" integrity="sha512-D9gUyxqja7hBtkWpPWGt9wfbfaMGVt9gnyCvYa+jojwwPHLCzUm5i8rpk7vD7wNee9bA35eYIjobYPaQuKS1MQ==" crossorigin></script>
+<script>window.addEventListener('DOMContentLoaded', () => {
+hljs.configure({languages: ['bash', 'css', 'diff', 'graphql', 'ini', 'javascript', 'json', 'plaintext', 'python', 'python-repl', 'rust', 'shell', 'sql', 'typescript', 'xml', 'yaml']});
+hljs.highlightAll();
+/* Collapse source docstrings */
+setTimeout(() => {
+[...document.querySelectorAll('.hljs.language-python > .hljs-string')]
+.filter(el => el.innerHTML.length > 200 && ['"""', "'''"].includes(el.innerHTML.substring(0, 3)))
+.forEach(el => {
+let d = document.createElement('details');
+d.classList.add('hljs-string');
+d.innerHTML = '<summary>"""</summary>' + el.innerHTML.substring(3);
+el.replaceWith(d);
+});
+}, 100);
+})</script>
+</head>
+<body>
+<main>
+<article id="content">
+<header>
+<h1 class="title">Module <code>MonsterEncounter.monsterencounter.data.monsters.Monster</code></h1>
+</header>
+<section id="section-intro">
+<p>Method for the monster package.</p>
+<p>Usage: Contains the method detailing the creation
+of monsters.</p>
+<p>Author: Sean Schulze
+Version: 0.1</p>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+<h2 class="section-title" id="header-classes">Classes</h2>
+<dl>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster"><code class="flex name class">
+<span>class <span class="ident">Monster</span></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class Monster():
+    &#34;&#34;&#34;Class details for each Monster.
+
+    Contains vars for:
+        &#34;name&#34;: str
+        &#34;meta&#34;: str
+        &#34;type&#34;: str
+        &#34;Armor Class&#34;: int
+        &#34;Hit Points&#34;: int
+        &#34;Speed&#34;: int
+        &#34;STR&#34;: int
+        &#34;STR_mod&#34;: int
+        &#34;DEX&#34;: &#34;10&#34;,
+        &#34;DEX_mod&#34;: &#34;(+0)&#34;,
+        &#34;CON&#34;: &#34;10&#34;,
+        &#34;CON_mod&#34;: &#34;(+0)&#34;,
+        &#34;INT&#34;: &#34;10&#34;,
+        &#34;INT_mod&#34;: &#34;(+0)&#34;,
+        &#34;WIS&#34;: &#34;14&#34;,
+        &#34;WIS_mod&#34;: &#34;(+2)&#34;,
+        &#34;CHA&#34;: &#34;11&#34;,
+        &#34;CHA_mod&#34;: &#34;(+0)&#34;,
+        &#34;Skills&#34;: &#34;Medicine +4, Religion +2&#34;,
+        &#34;Senses&#34;: &#34;Passive Perception 12&#34;,
+        &#34;Languages&#34;: &#34;Any one language (usually Common)&#34;,
+        &#34;Challenge&#34;: &#34;1/4 (50 XP)&#34;,
+        &#34;Damage Vulnerabilities&#34;: &#34;Fire&#34;,
+        &#34;Damage Immunities&#34;: &#34;Acid&#34;,
+        &#34;Damage Resistances&#34;: &#34;Lightning&#34;,
+        &#34;Condition Immunities&#34;: &#34;Charmed&#34;,
+        &#34;Traits&#34;: &#34;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Legendary Resistance (3/Day)&lt;/strong&gt;&lt;/em&gt;&#34;,
+        &#34;Actions&#34;: &#34;&lt;p&gt;&lt;em&gt;&lt;stronlf with a successful save.&lt;/p&gt;&#34;,
+        &#34;Legendary Actions&#34;: &#34;&lt;p&gt;The dragon can take&#34;,
+        And a print method to show the order.
+    &#34;&#34;&#34;
+
+    def __init__(self) -&gt; None:
+        &#34;&#34;&#34;Initialization method.
+
+        Initializes the first instance of the Monster
+        with it&#39;s base values with no special variables
+        active.
+        &#34;&#34;&#34;
+        self.__name: str = &#34;&#34;
+        self.__meta: str = &#34;&#34;
+        self.__types: str = &#34;&#34;
+        self.__armor_class: int = 0
+        self.__total_hit_points: int = 0
+        self.__current_hit_points: int = 0
+        self.__speed: int = 0
+        self.__strength: int = 0
+        self.__dexterity: int = 0
+        self.__constitution: int = 0
+        self.__intelligence: int = 0
+        self.__wisdom: int = 0
+        self.__charisma: int = 0
+        self.__skills: str = &#34;&#34;
+        self.__senses: str = &#34;&#34;
+        self.__languages: str = &#34;&#34;
+        self.__challenge: str = &#34;&#34;
+        self.__cr: float = 0.0
+        self.__difficulty: Difficulty = Difficulty.NORMAL
+        self.__original_stats: Dict = {}
+        self.__damage_immunities: str = &#34;&#34;
+        self.__condition_immunities: str = &#34;&#34;
+        self.__traits: str = &#34;&#34;
+        self.__actions: str = &#34;&#34;
+        self.__damage_resistances: str = &#34;&#34;
+        self.__damage_vulnerabilities: str = &#34;&#34;
+        self.__legendary_actions: str = &#34;&#34;
+        self.__saving_throws: str = &#34;&#34;
+
+    @property
+    def name(self) -&gt; str:
+        &#34;&#34;&#34;Returns the name value.&#34;&#34;&#34;
+        return self.__name
+
+    @name.setter
+    def name(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the name value.&#34;&#34;&#34;
+        self.__name = value
+
+    @property
+    def meta(self) -&gt; str:
+        &#34;&#34;&#34;Returns the meta value.&#34;&#34;&#34;
+        return self.__meta
+
+    @meta.setter
+    def meta(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the meta value.&#34;&#34;&#34;
+        self.__meta = value
+
+    @property
+    def types(self) -&gt; str:
+        &#34;&#34;&#34;Returns the types value.&#34;&#34;&#34;
+        return self.__types
+
+    @types.setter
+    def types(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the types value.&#34;&#34;&#34;
+        self.__types = value
+
+    @property
+    def armor_class(self) -&gt; int:
+        &#34;&#34;&#34;Returns the armor class value.&#34;&#34;&#34;
+        return self.__armor_class
+
+    @armor_class.setter
+    def armor_class(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the armor class value.&#34;&#34;&#34;
+        self.__armor_class = value
+
+    @property
+    def total_hit_points(self) -&gt; int:
+        &#34;&#34;&#34;Returns the total_hit_points value.&#34;&#34;&#34;
+        return self.__total_hit_points
+
+    @total_hit_points.setter
+    def total_hit_points(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the total_hit_points value.
+
+        Should also set current hit points on creation.
+        &#34;&#34;&#34;
+        self.__total_hit_points = value
+        self.__current_hit_points = value
+
+    @property
+    def current_hit_points(self) -&gt; int:
+        &#34;&#34;&#34;Returns the current_hit_points value.&#34;&#34;&#34;
+        return self.__current_hit_points
+
+    @current_hit_points.setter
+    def current_hit_points(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the current_hit_points value.
+
+        Checks whether the value is equal to or less than total.
+        &#34;&#34;&#34;
+        if 0 &lt;= value &lt;= self.__total_hit_points:
+            self.__current_hit_points = value
+
+    @property
+    def speed(self) -&gt; int:
+        &#34;&#34;&#34;Returns the speed value.&#34;&#34;&#34;
+        return self.__speed
+
+    @speed.setter
+    def speed(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the speed value.&#34;&#34;&#34;
+        self.__speed = value
+
+    @property
+    def strength(self) -&gt; int:
+        &#34;&#34;&#34;Returns the strength value.&#34;&#34;&#34;
+        return self.__strength
+
+    @strength.setter
+    def strength(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the strength value.&#34;&#34;&#34;
+        self.__strength = value
+
+    def strength_mod(self) -&gt; int:
+        &#34;&#34;&#34;Gets the strength mod.&#34;&#34;&#34;
+        if self.__strength is not None:
+            return (self.__strength - 10) // 2
+        else:
+            return 0
+
+    @property
+    def dexterity(self) -&gt; int:
+        &#34;&#34;&#34;Returns the dexterity value.&#34;&#34;&#34;
+        return self.__dexterity
+
+    @dexterity.setter
+    def dexterity(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the dexterity value.&#34;&#34;&#34;
+        self.__dexterity = value
+
+    def dexterity_mod(self) -&gt; int:
+        &#34;&#34;&#34;Gets the dex mod.&#34;&#34;&#34;
+        if self.__dexterity is not None:
+            return (self.__dexterity - 10) // 2
+        else:
+            return 0
+
+    @property
+    def constitution(self) -&gt; int:
+        &#34;&#34;&#34;Returns the constitution value.&#34;&#34;&#34;
+        return self.__constitution
+
+    @constitution.setter
+    def constitution(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the constitution value.&#34;&#34;&#34;
+        self.__constitution = value
+
+    def constitution_mod(self) -&gt; int:
+        &#34;&#34;&#34;Gets the con mod.&#34;&#34;&#34;
+        if self.__constitution is not None:
+            return (self.__constitution - 10) // 2
+        else:
+            return 0
+
+    @property
+    def intelligence(self) -&gt; int:
+        &#34;&#34;&#34;Returns the intelligence value.&#34;&#34;&#34;
+        return self.__intelligence
+
+    @intelligence.setter
+    def intelligence(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the intelligence value.&#34;&#34;&#34;
+        self.__intelligence = value
+
+    def intelligence_mod(self) -&gt; int:
+        &#34;&#34;&#34;Gets the intelligence mod.&#34;&#34;&#34;
+        if self.__intelligence is not None:
+            return (self.__intelligence - 10) // 2
+        else:
+            return 0
+
+    @property
+    def wisdom(self) -&gt; int:
+        &#34;&#34;&#34;Returns the wisdom value.&#34;&#34;&#34;
+        return self.__wisdom
+
+    @wisdom.setter
+    def wisdom(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the wisdom value.&#34;&#34;&#34;
+        self.__wisdom = value
+
+    def wisdom_mod(self) -&gt; int:
+        &#34;&#34;&#34;Gets the wisdom mod.&#34;&#34;&#34;
+        if self.__wisdom is not None:
+            return (self.__wisdom - 10) // 2
+        else:
+            return 0
+
+    @property
+    def charisma(self) -&gt; int:
+        &#34;&#34;&#34;Returns the charisma value.&#34;&#34;&#34;
+        return self.__charisma
+
+    @charisma.setter
+    def charisma(self, value: int) -&gt; None:
+        &#34;&#34;&#34;Changes the charisma value.&#34;&#34;&#34;
+        self.__charisma = value
+
+    def charisma_mod(self) -&gt; int:
+        &#34;&#34;&#34;Gets the charisma mod.&#34;&#34;&#34;
+        if self.__charisma is not None:
+            return (self.__charisma - 10) // 2
+        else:
+            return 0
+
+    @property
+    def skills(self) -&gt; str:
+        &#34;&#34;&#34;Returns the skills value.&#34;&#34;&#34;
+        return self.__skills
+
+    @skills.setter
+    def skills(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the skills value.&#34;&#34;&#34;
+        self.__skills = value
+
+    @property
+    def senses(self) -&gt; str:
+        &#34;&#34;&#34;Returns the senses value.&#34;&#34;&#34;
+        return self.__senses
+
+    @senses.setter
+    def senses(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the senses value.&#34;&#34;&#34;
+        self.__senses = value
+
+    @property
+    def languages(self) -&gt; str:
+        &#34;&#34;&#34;Returns the languages value.&#34;&#34;&#34;
+        return self.__languages
+
+    @languages.setter
+    def languages(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the languages value.&#34;&#34;&#34;
+        self.__languages = value
+
+    @property
+    def challenge(self) -&gt; str:
+        &#34;&#34;&#34;Returns the challenge value.&#34;&#34;&#34;
+        return self.__challenge
+
+    @challenge.setter
+    def challenge(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the challenge value.&#34;&#34;&#34;
+        self.__challenge = value
+
+    @property
+    def cr(self) -&gt; float:
+        &#34;&#34;&#34;Returns the cr value.&#34;&#34;&#34;
+        return self.__cr
+
+    @cr.setter
+    def cr(self, value: float) -&gt; None:
+        &#34;&#34;&#34;Changes the cr value.&#34;&#34;&#34;
+        self.__cr = value
+
+    @property
+    def damage_immunities(self) -&gt; str:
+        &#34;&#34;&#34;Returns the damage immunities value.&#34;&#34;&#34;
+        return self.__damage_immunities
+
+    @damage_immunities.setter
+    def damage_immunities(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the damage immunities value.&#34;&#34;&#34;
+        self.__damage_immunities = value
+
+    @property
+    def condition_immunities(self) -&gt; str:
+        &#34;&#34;&#34;Returns the condition immunities value.&#34;&#34;&#34;
+        return self.__condition_immunities
+
+    @condition_immunities.setter
+    def condition_immunities(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the condition immunities value.&#34;&#34;&#34;
+        self.__condition_immunities = value
+
+    @property
+    def traits(self) -&gt; str:
+        &#34;&#34;&#34;Returns the traits value.&#34;&#34;&#34;
+        return self.__traits
+
+    @traits.setter
+    def traits(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the traits value.&#34;&#34;&#34;
+        self.__traits = value
+
+    @property
+    def actions(self) -&gt; str:
+        &#34;&#34;&#34;Returns the actions value.&#34;&#34;&#34;
+        return self.__actions
+
+    @actions.setter
+    def actions(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the actions value.&#34;&#34;&#34;
+        self.__actions = value
+
+    @property
+    def damage_resistances(self) -&gt; str:
+        &#34;&#34;&#34;Returns the damage resistances value.&#34;&#34;&#34;
+        return self.__damage_resistances
+
+    @damage_resistances.setter
+    def damage_resistances(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the damage resistances value.&#34;&#34;&#34;
+        self.__damage_resistances = value
+
+    @property
+    def damage_vulnerabilities(self) -&gt; str:
+        &#34;&#34;&#34;Returns the damage vulnerabilities value.&#34;&#34;&#34;
+        return self.__damage_vulnerabilities
+
+    @damage_vulnerabilities.setter
+    def damage_vulnerabilities(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the damage vulnerabilities value.&#34;&#34;&#34;
+        self.__damage_vulnerabilities = value
+
+    def save_original_stats(self) -&gt; None:
+        &#34;&#34;&#34;Saves the monster&#39;s original statistics.&#34;&#34;&#34;
+        self.__original_stats = {&#34;armor_class&#34;: self.__armor_class,
+                                 &#34;hit_points&#34;: self.__total_hit_points,
+                                 &#34;strength&#34;: self.__strength,
+                                 &#34;dexterity&#34;: self.__dexterity,
+                                 &#34;constitution&#34;: self.__constitution,
+                                 &#34;intelligence&#34;: self.__intelligence,
+                                 &#34;wisdom&#34;: self.__wisdom,
+                                 &#34;charisma&#34;: self.__charisma,
+                                 &#34;cr&#34;: self.__cr}
+
+    @property
+    def difficulty(self) -&gt; Difficulty:
+        &#34;&#34;&#34;Return difficulty setting.&#34;&#34;&#34;
+        return self.__difficulty
+
+    @difficulty.setter
+    def difficulty(self, value: Difficulty) -&gt; None:
+        &#34;&#34;&#34;Changes difficulty and stats.&#34;&#34;&#34;
+        if value == self.__difficulty:
+            return
+        if not self.__original_stats:
+            raise ValueError
+        modifier: float = 0.0
+        stater: int = 0
+        if value == Difficulty.MINION:
+            modifier = 0.5
+            stater = -2
+        elif value == Difficulty.NORMAL:
+            modifier = 1.0
+        elif value == Difficulty.BOSS:
+            modifier = 1.5
+            stater = 2
+
+        self.__armor_class = self.__original_stats[&#34;armor_class&#34;] + stater
+        self.total_hit_points = round(self.__original_stats[&#34;hit_points&#34;] * modifier)
+        self.__current_hit_points = self.__total_hit_points
+        self.__strength = self.__original_stats[&#34;strength&#34;] + stater
+        self.__dexterity = self.__original_stats[&#34;dexterity&#34;] + stater
+        self.__constitution = self.__original_stats[&#34;constitution&#34;] + stater
+        self.__intelligence = self.__original_stats[&#34;intelligence&#34;] + stater
+        self.__wisdom = self.__original_stats[&#34;wisdom&#34;] + stater
+        self.__charisma = self.__original_stats[&#34;charisma&#34;] + stater
+        self.__cr = self.__original_stats[&#34;cr&#34;] + stater
+        if self.__cr &lt;= 0:
+            self.__cr = 0.125
+        self.__difficulty = value
+
+    @property
+    def legendary_actions(self) -&gt; str:
+        &#34;&#34;&#34;Returns the legendary actions value.&#34;&#34;&#34;
+        return self.__legendary_actions
+
+    @legendary_actions.setter
+    def legendary_actions(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the legendary actions value.&#34;&#34;&#34;
+        self.__legendary_actions = value
+
+    @property
+    def saving_throws(self) -&gt; str:
+        &#34;&#34;&#34;Returns the saving throws value.&#34;&#34;&#34;
+        return self.__saving_throws
+
+    @saving_throws.setter
+    def saving_throws(self, value: str) -&gt; None:
+        &#34;&#34;&#34;Changes the saving throws value.&#34;&#34;&#34;
+        self.__saving_throws = value
+
+    def __str__(self) -&gt; str:
+        &#34;&#34;&#34;To string method.
+
+        Returns a string for a monster name, difficulty, and cr.
+
+        Return:
+            String.
+        &#34;&#34;&#34;
+        return (f&#34;Name: {self.__name}\n&#34;
+                f&#34;Difficulty: {self.__difficulty}\n&#34;
+                f&#34;CR: {self.__cr}&#34;)
+
+    def __eq__(self, value: object) -&gt; bool:
+        &#34;&#34;&#34;Equal method.
+
+        Checks if the current instance is a dublicate of
+        a given Chess object. Returning true if yes and
+        false for no.
+
+        Args:
+            value: object of the Chess class.
+
+        Return:
+            True: If all values match for both instances.
+            False: Not all values match for both instances.
+        &#34;&#34;&#34;
+        if isinstance(value, Monster):
+            return (self.__name == value.name and
+                    self.__meta == value.meta and
+                    self.__types == value.types and
+                    self.__armor_class == value.armor_class and
+                    self.__total_hit_points == value.total_hit_points and
+                    self.__current_hit_points == value.current_hit_points and
+                    self.__speed == value.speed and
+                    self.__strength == value.strength and
+                    self.__dexterity == value.dexterity and
+                    self.__constitution == value.constitution and
+                    self.__intelligence == value.intelligence and
+                    self.__wisdom == value.wisdom and
+                    self.__charisma == value.charisma and
+                    self.__skills == value.skills and
+                    self.__senses == value.senses and
+                    self.__languages == value.languages and
+                    self.__challenge == value.challenge and
+                    self.__cr == value.cr and
+                    self.__difficulty == value.difficulty and
+                    self.__damage_immunities == value.damage_immunities and
+                    self.__condition_immunities == value.condition_immunities and
+                    self.__traits == value.traits and
+                    self.__actions == value.actions and
+                    self.__damage_resistances == value.damage_resistances and
+                    self.__damage_vulnerabilities == value.damage_vulnerabilities and
+                    self.__legendary_actions == value.legendary_actions and
+                    self.__saving_throws == value.saving_throws)
+        else:
+            return False</code></pre>
+</details>
+<div class="desc"><p>Class details for each Monster.</p>
+<p>Contains vars for:
+"name": str
+"meta": str
+"type": str
+"Armor Class": int
+"Hit Points": int
+"Speed": int
+"STR": int
+"STR_mod": int
+"DEX": "10",
+"DEX_mod": "(+0)",
+"CON": "10",
+"CON_mod": "(+0)",
+"INT": "10",
+"INT_mod": "(+0)",
+"WIS": "14",
+"WIS_mod": "(+2)",
+"CHA": "11",
+"CHA_mod": "(+0)",
+"Skills": "Medicine +4, Religion +2",
+"Senses": "Passive Perception 12",
+"Languages": "Any one language (usually Common)",
+"Challenge": "1/4 (50 XP)",
+"Damage Vulnerabilities": "Fire",
+"Damage Immunities": "Acid",
+"Damage Resistances": "Lightning",
+"Condition Immunities": "Charmed",
+"Traits": "<p><em><strong>Legendary Resistance (3/Day)</strong></em>",
+"Actions": "<p><em>&lt;stronlf with a successful save.</p>",
+"Legendary Actions": "<p>The dragon can take",
+And a print method to show the order.</p>
+<p>Initialization method.</p>
+<p>Initializes the first instance of the Monster
+with it's base values with no special variables
+active.</p></div>
+<h3>Instance variables</h3>
+<dl>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.actions"><code class="name">prop <span class="ident">actions</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def actions(self) -&gt; str:
+    &#34;&#34;&#34;Returns the actions value.&#34;&#34;&#34;
+    return self.__actions</code></pre>
+</details>
+<div class="desc"><p>Returns the actions value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.armor_class"><code class="name">prop <span class="ident">armor_class</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def armor_class(self) -&gt; int:
+    &#34;&#34;&#34;Returns the armor class value.&#34;&#34;&#34;
+    return self.__armor_class</code></pre>
+</details>
+<div class="desc"><p>Returns the armor class value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.challenge"><code class="name">prop <span class="ident">challenge</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def challenge(self) -&gt; str:
+    &#34;&#34;&#34;Returns the challenge value.&#34;&#34;&#34;
+    return self.__challenge</code></pre>
+</details>
+<div class="desc"><p>Returns the challenge value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.charisma"><code class="name">prop <span class="ident">charisma</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def charisma(self) -&gt; int:
+    &#34;&#34;&#34;Returns the charisma value.&#34;&#34;&#34;
+    return self.__charisma</code></pre>
+</details>
+<div class="desc"><p>Returns the charisma value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.condition_immunities"><code class="name">prop <span class="ident">condition_immunities</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def condition_immunities(self) -&gt; str:
+    &#34;&#34;&#34;Returns the condition immunities value.&#34;&#34;&#34;
+    return self.__condition_immunities</code></pre>
+</details>
+<div class="desc"><p>Returns the condition immunities value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.constitution"><code class="name">prop <span class="ident">constitution</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def constitution(self) -&gt; int:
+    &#34;&#34;&#34;Returns the constitution value.&#34;&#34;&#34;
+    return self.__constitution</code></pre>
+</details>
+<div class="desc"><p>Returns the constitution value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.cr"><code class="name">prop <span class="ident">cr</span> : float</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def cr(self) -&gt; float:
+    &#34;&#34;&#34;Returns the cr value.&#34;&#34;&#34;
+    return self.__cr</code></pre>
+</details>
+<div class="desc"><p>Returns the cr value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.current_hit_points"><code class="name">prop <span class="ident">current_hit_points</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def current_hit_points(self) -&gt; int:
+    &#34;&#34;&#34;Returns the current_hit_points value.&#34;&#34;&#34;
+    return self.__current_hit_points</code></pre>
+</details>
+<div class="desc"><p>Returns the current_hit_points value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_immunities"><code class="name">prop <span class="ident">damage_immunities</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def damage_immunities(self) -&gt; str:
+    &#34;&#34;&#34;Returns the damage immunities value.&#34;&#34;&#34;
+    return self.__damage_immunities</code></pre>
+</details>
+<div class="desc"><p>Returns the damage immunities value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_resistances"><code class="name">prop <span class="ident">damage_resistances</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def damage_resistances(self) -&gt; str:
+    &#34;&#34;&#34;Returns the damage resistances value.&#34;&#34;&#34;
+    return self.__damage_resistances</code></pre>
+</details>
+<div class="desc"><p>Returns the damage resistances value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_vulnerabilities"><code class="name">prop <span class="ident">damage_vulnerabilities</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def damage_vulnerabilities(self) -&gt; str:
+    &#34;&#34;&#34;Returns the damage vulnerabilities value.&#34;&#34;&#34;
+    return self.__damage_vulnerabilities</code></pre>
+</details>
+<div class="desc"><p>Returns the damage vulnerabilities value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.dexterity"><code class="name">prop <span class="ident">dexterity</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def dexterity(self) -&gt; int:
+    &#34;&#34;&#34;Returns the dexterity value.&#34;&#34;&#34;
+    return self.__dexterity</code></pre>
+</details>
+<div class="desc"><p>Returns the dexterity value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.difficulty"><code class="name">prop <span class="ident">difficulty</span> : <a title="MonsterEncounter.monsterencounter.data.enum.Difficulty.Difficulty" href="../enum/Difficulty.html#MonsterEncounter.monsterencounter.data.enum.Difficulty.Difficulty">Difficulty</a></code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def difficulty(self) -&gt; Difficulty:
+    &#34;&#34;&#34;Return difficulty setting.&#34;&#34;&#34;
+    return self.__difficulty</code></pre>
+</details>
+<div class="desc"><p>Return difficulty setting.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.intelligence"><code class="name">prop <span class="ident">intelligence</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def intelligence(self) -&gt; int:
+    &#34;&#34;&#34;Returns the intelligence value.&#34;&#34;&#34;
+    return self.__intelligence</code></pre>
+</details>
+<div class="desc"><p>Returns the intelligence value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.languages"><code class="name">prop <span class="ident">languages</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def languages(self) -&gt; str:
+    &#34;&#34;&#34;Returns the languages value.&#34;&#34;&#34;
+    return self.__languages</code></pre>
+</details>
+<div class="desc"><p>Returns the languages value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.legendary_actions"><code class="name">prop <span class="ident">legendary_actions</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def legendary_actions(self) -&gt; str:
+    &#34;&#34;&#34;Returns the legendary actions value.&#34;&#34;&#34;
+    return self.__legendary_actions</code></pre>
+</details>
+<div class="desc"><p>Returns the legendary actions value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.meta"><code class="name">prop <span class="ident">meta</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def meta(self) -&gt; str:
+    &#34;&#34;&#34;Returns the meta value.&#34;&#34;&#34;
+    return self.__meta</code></pre>
+</details>
+<div class="desc"><p>Returns the meta value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.name"><code class="name">prop <span class="ident">name</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def name(self) -&gt; str:
+    &#34;&#34;&#34;Returns the name value.&#34;&#34;&#34;
+    return self.__name</code></pre>
+</details>
+<div class="desc"><p>Returns the name value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.saving_throws"><code class="name">prop <span class="ident">saving_throws</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def saving_throws(self) -&gt; str:
+    &#34;&#34;&#34;Returns the saving throws value.&#34;&#34;&#34;
+    return self.__saving_throws</code></pre>
+</details>
+<div class="desc"><p>Returns the saving throws value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.senses"><code class="name">prop <span class="ident">senses</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def senses(self) -&gt; str:
+    &#34;&#34;&#34;Returns the senses value.&#34;&#34;&#34;
+    return self.__senses</code></pre>
+</details>
+<div class="desc"><p>Returns the senses value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.skills"><code class="name">prop <span class="ident">skills</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def skills(self) -&gt; str:
+    &#34;&#34;&#34;Returns the skills value.&#34;&#34;&#34;
+    return self.__skills</code></pre>
+</details>
+<div class="desc"><p>Returns the skills value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.speed"><code class="name">prop <span class="ident">speed</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def speed(self) -&gt; int:
+    &#34;&#34;&#34;Returns the speed value.&#34;&#34;&#34;
+    return self.__speed</code></pre>
+</details>
+<div class="desc"><p>Returns the speed value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.strength"><code class="name">prop <span class="ident">strength</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def strength(self) -&gt; int:
+    &#34;&#34;&#34;Returns the strength value.&#34;&#34;&#34;
+    return self.__strength</code></pre>
+</details>
+<div class="desc"><p>Returns the strength value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.total_hit_points"><code class="name">prop <span class="ident">total_hit_points</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def total_hit_points(self) -&gt; int:
+    &#34;&#34;&#34;Returns the total_hit_points value.&#34;&#34;&#34;
+    return self.__total_hit_points</code></pre>
+</details>
+<div class="desc"><p>Returns the total_hit_points value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.traits"><code class="name">prop <span class="ident">traits</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def traits(self) -&gt; str:
+    &#34;&#34;&#34;Returns the traits value.&#34;&#34;&#34;
+    return self.__traits</code></pre>
+</details>
+<div class="desc"><p>Returns the traits value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.types"><code class="name">prop <span class="ident">types</span> : str</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def types(self) -&gt; str:
+    &#34;&#34;&#34;Returns the types value.&#34;&#34;&#34;
+    return self.__types</code></pre>
+</details>
+<div class="desc"><p>Returns the types value.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.wisdom"><code class="name">prop <span class="ident">wisdom</span> : int</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@property
+def wisdom(self) -&gt; int:
+    &#34;&#34;&#34;Returns the wisdom value.&#34;&#34;&#34;
+    return self.__wisdom</code></pre>
+</details>
+<div class="desc"><p>Returns the wisdom value.</p></div>
+</dd>
+</dl>
+<h3>Methods</h3>
+<dl>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.charisma_mod"><code class="name flex">
+<span>def <span class="ident">charisma_mod</span></span>(<span>self) ‑> int</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def charisma_mod(self) -&gt; int:
+    &#34;&#34;&#34;Gets the charisma mod.&#34;&#34;&#34;
+    if self.__charisma is not None:
+        return (self.__charisma - 10) // 2
+    else:
+        return 0</code></pre>
+</details>
+<div class="desc"><p>Gets the charisma mod.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.constitution_mod"><code class="name flex">
+<span>def <span class="ident">constitution_mod</span></span>(<span>self) ‑> int</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def constitution_mod(self) -&gt; int:
+    &#34;&#34;&#34;Gets the con mod.&#34;&#34;&#34;
+    if self.__constitution is not None:
+        return (self.__constitution - 10) // 2
+    else:
+        return 0</code></pre>
+</details>
+<div class="desc"><p>Gets the con mod.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.dexterity_mod"><code class="name flex">
+<span>def <span class="ident">dexterity_mod</span></span>(<span>self) ‑> int</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def dexterity_mod(self) -&gt; int:
+    &#34;&#34;&#34;Gets the dex mod.&#34;&#34;&#34;
+    if self.__dexterity is not None:
+        return (self.__dexterity - 10) // 2
+    else:
+        return 0</code></pre>
+</details>
+<div class="desc"><p>Gets the dex mod.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.intelligence_mod"><code class="name flex">
+<span>def <span class="ident">intelligence_mod</span></span>(<span>self) ‑> int</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def intelligence_mod(self) -&gt; int:
+    &#34;&#34;&#34;Gets the intelligence mod.&#34;&#34;&#34;
+    if self.__intelligence is not None:
+        return (self.__intelligence - 10) // 2
+    else:
+        return 0</code></pre>
+</details>
+<div class="desc"><p>Gets the intelligence mod.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.save_original_stats"><code class="name flex">
+<span>def <span class="ident">save_original_stats</span></span>(<span>self) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def save_original_stats(self) -&gt; None:
+    &#34;&#34;&#34;Saves the monster&#39;s original statistics.&#34;&#34;&#34;
+    self.__original_stats = {&#34;armor_class&#34;: self.__armor_class,
+                             &#34;hit_points&#34;: self.__total_hit_points,
+                             &#34;strength&#34;: self.__strength,
+                             &#34;dexterity&#34;: self.__dexterity,
+                             &#34;constitution&#34;: self.__constitution,
+                             &#34;intelligence&#34;: self.__intelligence,
+                             &#34;wisdom&#34;: self.__wisdom,
+                             &#34;charisma&#34;: self.__charisma,
+                             &#34;cr&#34;: self.__cr}</code></pre>
+</details>
+<div class="desc"><p>Saves the monster's original statistics.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.strength_mod"><code class="name flex">
+<span>def <span class="ident">strength_mod</span></span>(<span>self) ‑> int</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def strength_mod(self) -&gt; int:
+    &#34;&#34;&#34;Gets the strength mod.&#34;&#34;&#34;
+    if self.__strength is not None:
+        return (self.__strength - 10) // 2
+    else:
+        return 0</code></pre>
+</details>
+<div class="desc"><p>Gets the strength mod.</p></div>
+</dd>
+<dt id="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.wisdom_mod"><code class="name flex">
+<span>def <span class="ident">wisdom_mod</span></span>(<span>self) ‑> int</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def wisdom_mod(self) -&gt; int:
+    &#34;&#34;&#34;Gets the wisdom mod.&#34;&#34;&#34;
+    if self.__wisdom is not None:
+        return (self.__wisdom - 10) // 2
+    else:
+        return 0</code></pre>
+</details>
+<div class="desc"><p>Gets the wisdom mod.</p></div>
+</dd>
+</dl>
+</dd>
+</dl>
+</section>
+</article>
+<nav id="sidebar">
+<div class="toc">
+<ul></ul>
+</div>
+<ul id="index">
+<li><h3>Super-module</h3>
+<ul>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters" href="index.html">MonsterEncounter.monsterencounter.data.monsters</a></code></li>
+</ul>
+</li>
+<li><h3><a href="#header-classes">Classes</a></h3>
+<ul>
+<li>
+<h4><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster">Monster</a></code></h4>
+<ul class="">
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.actions" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.actions">actions</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.armor_class" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.armor_class">armor_class</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.challenge" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.challenge">challenge</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.charisma" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.charisma">charisma</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.charisma_mod" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.charisma_mod">charisma_mod</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.condition_immunities" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.condition_immunities">condition_immunities</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.constitution" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.constitution">constitution</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.constitution_mod" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.constitution_mod">constitution_mod</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.cr" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.cr">cr</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.current_hit_points" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.current_hit_points">current_hit_points</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_immunities" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_immunities">damage_immunities</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_resistances" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_resistances">damage_resistances</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_vulnerabilities" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.damage_vulnerabilities">damage_vulnerabilities</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.dexterity" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.dexterity">dexterity</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.dexterity_mod" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.dexterity_mod">dexterity_mod</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.difficulty" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.difficulty">difficulty</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.intelligence" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.intelligence">intelligence</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.intelligence_mod" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.intelligence_mod">intelligence_mod</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.languages" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.languages">languages</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.legendary_actions" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.legendary_actions">legendary_actions</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.meta" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.meta">meta</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.name" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.name">name</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.save_original_stats" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.save_original_stats">save_original_stats</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.saving_throws" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.saving_throws">saving_throws</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.senses" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.senses">senses</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.skills" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.skills">skills</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.speed" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.speed">speed</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.strength" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.strength">strength</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.strength_mod" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.strength_mod">strength_mod</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.total_hit_points" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.total_hit_points">total_hit_points</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.traits" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.traits">traits</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.types" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.types">types</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.wisdom" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.wisdom">wisdom</a></code></li>
+<li><code><a title="MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.wisdom_mod" href="#MonsterEncounter.monsterencounter.data.monsters.Monster.Monster.wisdom_mod">wisdom_mod</a></code></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</main>
+<footer id="footer">
+<p>Generated by <a href="https://pdoc3.github.io/pdoc" title="pdoc: Python API documentation generator"><cite>pdoc</cite> 0.11.6</a>.</p>
+</footer>
+</body>
+</html>
